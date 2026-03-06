@@ -1,0 +1,628 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.34,0:00:01.26,Default,,0,0,0,,{\b1}[gunshots]{\b0}
+Dialogue: 1,0:00:01.30,0:00:02.72,Default,,0,0,0,,{\b1}[panting]{\b0}
+Dialogue: 1,0:00:02.76,0:00:04.26,Default,,0,0,0,,{\b1}-[YANG CHENG'S MOM] Ah!\N-[YANG CHENG'S DAD] Uh!{\b0}
+Dialogue: 1,0:00:04.31,0:00:06.64,Default,,0,0,0,,{\b1}-[gunshot]\N-[Yang Cheng's mom screams]{\b0}
+Dialogue: 1,0:00:06.68,0:00:08.14,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:08.19,0:00:09.31,Default,,0,0,0,,{\b1}[criminal 5A chuckle]{\b0}
+Dialogue: 1,0:00:09.35,0:00:10.73,Default,,0,0,0,,{\b1}[heart pounding]{\b0}
+Dialogue: 1,0:00:10.77,0:00:12.15,Default,,0,0,0,,{\b1}[CRIMINAL 5A] Ahh,\Nwhat do we do with the kid?{\b0}
+Dialogue: 1,0:00:12.19,0:00:13.36,Default,,0,0,0,,{\b1}[CRIMINAL 5B]\NTake him and sell him.{\b0}
+Dialogue: 1,0:00:13.40,0:00:15.69,Default,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:00:15.73,0:00:16.86,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:00:16.90,0:00:18.86,Default,,0,0,0,,{\b1}-[CRIMINAL 5B] Get up!\N-[rumbling]{\b0}
+Dialogue: 1,0:00:19.53,0:00:20.78,Default,,0,0,0,,{\b1}[CRIMINAL 5B]\NWho's there?{\b0}
+Dialogue: 1,0:00:20.82,0:00:22.70,Default,,0,0,0,,{\b1}-[groans]\N-[running footsteps]{\b0}
+Dialogue: 1,0:00:23.62,0:00:25.03,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:00:25.08,0:00:27.58,Default,,0,0,0,,{\b1}-[criminal 5B screaming]\N-[gasps]{\b0}
+Dialogue: 1,0:00:29.12,0:00:30.17,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:00:30.21,0:00:31.71,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:00:32.84,0:00:35.17,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:35.21,0:00:36.88,Default,,0,0,0,,{\b1}[whimpering]{\b0}
+Dialogue: 1,0:00:36.92,0:00:38.42,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:38.46,0:00:39.92,Default,,0,0,0,,{\b1}-[YANG CHENG (CHILD)] Daddy.\N-[Old E-Soul sighs]{\b0}
+Dialogue: 1,0:00:39.97,0:00:41.59,Default,,0,0,0,,{\b1}[YANG CHENG (CHILD)]\NMommy.{\b0}
+Dialogue: 1,0:00:41.64,0:00:43.68,Default,,0,0,0,,{\b1}[whimpering]{\b0}
+Dialogue: 1,0:00:45.85,0:00:47.47,Default,,0,0,0,,{\b1}[OLD E-SOUL]\NYoung man.{\b0}
+Dialogue: 1,0:00:47.52,0:00:48.60,Default,,0,0,0,,{\b1}Um?{\b0}
+Dialogue: 1,0:00:48.64,0:00:50.10,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:50.14,0:00:51.85,Default,,0,0,0,,{\b1}[OLD E-SOUL]\NWhat is your name?{\b0}
+Dialogue: 1,0:00:51.90,0:00:53.19,Default,,0,0,0,,{\b1}[siren wailing]{\b0}
+Dialogue: 1,0:00:53.23,0:00:55.73,Default,,0,0,0,,{\b1}Yang...Cheng.{\b0}
+Dialogue: 1,0:00:55.77,0:00:57.65,Default,,0,0,0,,{\b1}[siren wailing]{\b0}
+Dialogue: 1,0:01:10.29,0:01:12.08,Default,,0,0,0,,{\b1}[MALE OB TV HOST 5A]\NIn his 34 year career,{\b0}
+Dialogue: 1,0:01:12.12,0:01:14.63,Default,,0,0,0,,{\b1}the brave\Nand mysterious hero E-Soul{\b0}
+Dialogue: 1,0:01:14.67,0:01:16.34,Default,,0,0,0,,{\b1}has never shown his face.{\b0}
+Dialogue: 1,0:01:16.38,0:01:17.88,Default,,0,0,0,,{\b1}[ROCK]\NYou're scaring me, Yang Cheng!{\b0}
+Dialogue: 1,0:01:17.92,0:01:19.51,Default,,0,0,0,,{\b1}[YANG CHENG]\NC'mon, Uncle Rock!{\b0}
+Dialogue: 1,0:01:19.55,0:01:20.84,Default,,0,0,0,,{\b1}I'm busy, for real!{\b0}
+Dialogue: 1,0:01:20.88,0:01:21.97,Default,,0,0,0,,{\b1}[ROCK]\NThis isn't about that class rep{\b0}
+Dialogue: 1,0:01:22.01,0:01:23.05,Default,,0,0,0,,{\b1}of yours again, is it?{\b0}
+Dialogue: 1,0:01:23.09,0:01:24.97,Default,,0,0,0,,{\b1}Yeah, it...\N[grunts]{\b0}
+Dialogue: 1,0:01:25.01,0:01:26.47,Default,,0,0,0,,{\b1}It's Xia Qing!{\b0}
+Dialogue: 1,0:01:26.51,0:01:27.81,Default,,0,0,0,,{\b1}[ROCK] Huh, you've had\Na crush on her for years{\b0}
+Dialogue: 1,0:01:27.85,0:01:29.31,Default,,0,0,0,,{\b1}and you haven't made a move.{\b0}
+Dialogue: 1,0:01:29.35,0:01:31.10,Default,,0,0,0,,{\b1}Gotta tell ya, it's starting\Nto get depressing.{\b0}
+Dialogue: 1,0:01:31.14,0:01:32.77,Default,,0,0,0,,{\b1}You know Lucky Cyan?{\b0}
+Dialogue: 1,0:01:32.81,0:01:34.27,Default,,0,0,0,,{\b1}-[ROCK] Like the color?\N-[YANG CHENG] Like the singer.{\b0}
+Dialogue: 1,0:01:34.31,0:01:35.94,Default,,0,0,0,,{\b1}-[YANG CHENG] Her favorite!\N-[ROCK] Oh.{\b0}
+Dialogue: 1,0:01:35.98,0:01:37.78,Default,,0,0,0,,{\b1}[YANG CHENG] I saved up a ton\Nto get us tickets.{\b0}
+Dialogue: 1,0:01:37.82,0:01:39.28,Default,,0,0,0,,{\b1}[brakes squealing]{\b0}
+Dialogue: 1,0:01:39.32,0:01:41.07,Default,,0,0,0,,{\b1}I'm gonna see her now.\NWe'll talk later, yeah?{\b0}
+Dialogue: 1,0:01:41.11,0:01:42.82,Default,,0,0,0,,{\b1}[ROCK] But what about that\Nperformance opportunity I--{\b0}
+Dialogue: 1,0:01:42.86,0:01:44.32,Default,,0,0,0,,{\b1}[YANG CHENG]\NGive it to someone else!{\b0}
+Dialogue: 1,0:01:44.36,0:01:45.20,Default,,0,0,0,,{\b1}-[ROCK] What?\N-[YANG CHENG] I'm hanging up!{\b0}
+Dialogue: 1,0:01:45.24,0:01:46.37,Default,,0,0,0,,{\b1}[ROCK]\NHey!{\b0}
+Dialogue: 1,0:01:46.41,0:01:47.87,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:01:47.91,0:01:49.95,Default,,0,0,0,,{\b1}That should wrap up\Neverything for our class.{\b0}
+Dialogue: 1,0:01:49.99,0:01:51.54,Default,,0,0,0,,{\b1}Thanks so much.{\b0}
+Dialogue: 1,0:01:51.58,0:01:54.33,Default,,0,0,0,,{\b1}I couldn't have sorted\Nall these forms without you.{\b0}
+Dialogue: 1,0:01:54.37,0:01:57.25,Default,,0,0,0,,{\b1}Don't forget to give them\Nto Mr. Qian later, okay?{\b0}
+Dialogue: 1,0:01:57.54,0:01:58.50,Default,,0,0,0,,{\b1}Uh, so...{\b0}
+Dialogue: 1,0:01:58.54,0:02:00.01,Default,,0,0,0,,{\b1}-Oh, right.\N-Hm?{\b0}
+Dialogue: 1,0:02:00.05,0:02:01.42,Default,,0,0,0,,{\b1}What's your career goal?{\b0}
+Dialogue: 1,0:02:01.46,0:02:03.34,Default,,0,0,0,,{\b1}You haven't filled out\Nyour form yet.{\b0}
+Dialogue: 1,0:02:03.97,0:02:06.51,Default,,0,0,0,,{\b1}[YANG CHENG] [gasps]\NSorry, no time.{\b0}
+Dialogue: 1,0:02:06.55,0:02:08.10,Default,,0,0,0,,{\b1}But I'll do it soon, I swear.{\b0}
+Dialogue: 1,0:02:08.14,0:02:10.60,Default,,0,0,0,,{\b1}-I did find a job.\N-Oh?{\b0}
+Dialogue: 1,0:02:10.64,0:02:12.77,Default,,0,0,0,,{\b1}-What kind of a job?\N-Xia Qing.{\b0}
+Dialogue: 1,0:02:12.81,0:02:14.39,Default,,0,0,0,,{\b1}I need to talk to you.{\b0}
+Dialogue: 1,0:02:14.44,0:02:17.94,Default,,0,0,0,,{\b1}We-we've been through\Na lot together as classmates.{\b0}
+Dialogue: 1,0:02:17.98,0:02:20.11,Default,,0,0,0,,{\b1}and now that we're about\Nto graduate, I just--{\b0}
+Dialogue: 1,0:02:20.15,0:02:22.44,Default,,0,0,0,,{\b1}If you're going through\Na hard time, you can tell me.{\b0}
+Dialogue: 1,0:02:22.49,0:02:24.11,Default,,0,0,0,,{\b1}No, that's not what I meant.{\b0}
+Dialogue: 1,0:02:24.15,0:02:25.11,Default,,0,0,0,,{\b1}[heart thumping]\NWhat I wanted{\b0}
+Dialogue: 1,0:02:25.15,0:02:26.99,Default,,0,0,0,,{\b1}to ask you was, uh...{\b0}
+Dialogue: 1,0:02:27.03,0:02:29.24,Default,,0,0,0,,{\b1}-Do...do you want to...\N-[knocking on door]{\b0}
+Dialogue: 1,0:02:29.28,0:02:30.49,Default,,0,0,0,,{\b1}Uh?{\b0}
+Dialogue: 1,0:02:30.54,0:02:32.58,Default,,0,0,0,,{\b1}Hey, Xia Qing, sorry, I'm late.{\b0}
+Dialogue: 1,0:02:32.62,0:02:34.25,Default,,0,0,0,,{\b1}[XIA QING] You're\Nthe last one, Shang Chao.{\b0}
+Dialogue: 1,0:02:34.29,0:02:36.04,Default,,0,0,0,,{\b1}Here you go, all done.{\b0}
+Dialogue: 1,0:02:36.33,0:02:38.67,Default,,0,0,0,,{\b1}[XIA QING] I thought you were\Nstarting your own business.{\b0}
+Dialogue: 1,0:02:38.71,0:02:39.96,Default,,0,0,0,,{\b1}What are all these companies?{\b0}
+Dialogue: 1,0:02:40.00,0:02:41.96,Default,,0,0,0,,{\b1}They're places\NI've done internships.{\b0}
+Dialogue: 1,0:02:42.01,0:02:43.51,Default,,0,0,0,,{\b1}The hero industry is tough.{\b0}
+Dialogue: 1,0:02:43.55,0:02:44.67,Default,,0,0,0,,{\b1}I need to learn all I can.{\b0}
+Dialogue: 1,0:02:44.72,0:02:46.59,Default,,0,0,0,,{\b1}[chuckles]\NOkay.{\b0}
+Dialogue: 1,0:02:46.64,0:02:48.22,Default,,0,0,0,,{\b1}Just don't work too hard.{\b0}
+Dialogue: 1,0:02:48.68,0:02:49.97,Default,,0,0,0,,{\b1}Oh, sorry.{\b0}
+Dialogue: 1,0:02:50.01,0:02:51.39,Default,,0,0,0,,{\b1}What was it\Nyou were you saying?{\b0}
+Dialogue: 1,0:02:51.43,0:02:53.93,Default,,0,0,0,,{\b1}Oh, nothing.\NI actually have a shift.{\b0}
+Dialogue: 1,0:02:53.98,0:02:55.89,Default,,0,0,0,,{\b1}Got a job?\NHey, good for you.{\b0}
+Dialogue: 1,0:02:55.94,0:02:58.15,Default,,0,0,0,,{\b1}It's a weekend,\Nyou're still working?{\b0}
+Dialogue: 1,0:02:58.19,0:02:59.36,Default,,0,0,0,,{\b1}Ahh...{\b0}
+Dialogue: 1,0:02:59.40,0:03:00.90,Default,,0,0,0,,{\b1}Extra work, extra pay!{\b0}
+Dialogue: 1,0:03:00.94,0:03:03.28,Default,,0,0,0,,{\b1}[ROCK] No pay,\NI already told you that!{\b0}
+Dialogue: 1,0:03:03.32,0:03:04.90,Default,,0,0,0,,{\b1}[sighs]\NBut it's worth it.{\b0}
+Dialogue: 1,0:03:04.95,0:03:07.28,Default,,0,0,0,,{\b1}MG's sending\Nan exec to come watch.{\b0}
+Dialogue: 1,0:03:07.32,0:03:08.74,Default,,0,0,0,,{\b1}So, you need to get out there.{\b0}
+Dialogue: 1,0:03:08.78,0:03:10.78,Default,,0,0,0,,{\b1}Impress them,\Nand they might let you perform{\b0}
+Dialogue: 1,0:03:10.83,0:03:12.79,Default,,0,0,0,,{\b1}at E-Soul's 34th anniversary!{\b0}
+Dialogue: 1,0:03:12.83,0:03:14.16,Default,,0,0,0,,{\b1}This could be your big break.{\b0}
+Dialogue: 1,0:03:14.20,0:03:15.79,Default,,0,0,0,,{\b1}Don't get stuck on the dough.{\b0}
+Dialogue: 1,0:03:15.83,0:03:17.12,Default,,0,0,0,,{\b1}And besides, I know how badly{\b0}
+Dialogue: 1,0:03:17.17,0:03:19.00,Default,,0,0,0,,{\b1}you've wanted to meet\NE-Soul again.{\b0}
+Dialogue: 1,0:03:19.04,0:03:20.79,Default,,0,0,0,,{\b1}Don't blow this chance.{\b0}
+Dialogue: 1,0:03:20.84,0:03:23.46,Default,,0,0,0,,{\b1}Now, suit up and give\Nthe people a good show.{\b0}
+Dialogue: 1,0:03:23.51,0:03:24.55,Default,,0,0,0,,{\b1}Break a leg, champ.{\b0}
+Dialogue: 1,0:03:24.59,0:03:26.09,Default,,0,0,0,,{\b1}[all cheering]{\b0}
+Dialogue: 1,0:03:26.13,0:03:27.68,Default,,0,0,0,,{\b1}[MALE ANNOUNCER 5A]\NGood evening, young heroes!{\b0}
+Dialogue: 1,0:03:27.72,0:03:31.22,Default,,0,0,0,,{\b1}Let's welcome\Ntonight's star, E-Soul!{\b0}
+Dialogue: 1,0:03:31.26,0:03:33.85,Default,,0,0,0,,{\b1}When my lightning strikes,\Nmy enemies fall!{\b0}
+Dialogue: 1,0:03:33.89,0:03:36.35,Default,,0,0,0,,{\b1}[MALE ACTOR 5A] [laughs]\NI am Magic Shadow!{\b0}
+Dialogue: 1,0:03:36.39,0:03:37.89,Default,,0,0,0,,{\b1}[YANG CHENG]\NStop right there, villain!{\b0}
+Dialogue: 1,0:03:37.94,0:03:39.44,Default,,0,0,0,,{\b1}You can't get past me!{\b0}
+Dialogue: 1,0:03:39.48,0:03:41.23,Default,,0,0,0,,{\b1}[MALE ACTOR 5A] Then\NI'll make you all disappear!{\b0}
+Dialogue: 1,0:03:41.27,0:03:43.90,Default,,0,0,0,,{\b1}[YANG CHENG] Try as you may,\Nyou will never succeed!{\b0}
+Dialogue: 1,0:03:43.94,0:03:45.07,Default,,0,0,0,,{\b1}Lightning Slash!{\b0}
+Dialogue: 1,0:03:45.11,0:03:46.49,Default,,0,0,0,,{\b1}-[groans]\N-[thuds]{\b0}
+Dialogue: 1,0:03:46.53,0:03:48.66,Default,,0,0,0,,{\b1}[crowd applauding]{\b0}
+Dialogue: 1,0:03:48.70,0:03:50.45,Default,,0,0,0,,{\b1}Whoo! Yeah!{\b0}
+Dialogue: 1,0:03:51.03,0:03:52.95,Default,,0,0,0,,{\b1}Did you kiddos\Nhave fun at tonight's show?{\b0}
+Dialogue: 1,0:03:52.99,0:03:54.37,Default,,0,0,0,,{\b1}[CHILDREN]\NYeah!{\b0}
+Dialogue: 1,0:03:54.41,0:03:55.45,Default,,0,0,0,,{\b1}No.{\b0}
+Dialogue: 1,0:03:55.50,0:03:56.91,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:03:56.95,0:03:59.67,Default,,0,0,0,,{\b1}I'm sorry, is this\Na performance or the news?{\b0}
+Dialogue: 1,0:03:59.71,0:04:01.79,Default,,0,0,0,,{\b1}He fights Shadow,\Nyou fight him.{\b0}
+Dialogue: 1,0:04:01.83,0:04:03.59,Default,,0,0,0,,{\b1}He fights Rat King, same thing!{\b0}
+Dialogue: 1,0:04:03.63,0:04:06.42,Default,,0,0,0,,{\b1}It's not fun,\Nit's predictable and lame!{\b0}
+Dialogue: 1,0:04:06.46,0:04:07.84,Default,,0,0,0,,{\b1}You're not even up to date,{\b0}
+Dialogue: 1,0:04:07.88,0:04:09.72,Default,,0,0,0,,{\b1}you're using a costume\Nfrom five years ago,{\b0}
+Dialogue: 1,0:04:09.76,0:04:12.26,Default,,0,0,0,,{\b1}backgrounds from ten,\Nand choreo from twenty!{\b0}
+Dialogue: 1,0:04:12.30,0:04:14.35,Default,,0,0,0,,{\b1}Do you think\Nwe'll accept this trash?{\b0}
+Dialogue: 1,0:04:14.39,0:04:15.85,Default,,0,0,0,,{\b1}I wanna refund!{\b0}
+Dialogue: 1,0:04:15.89,0:04:18.52,Default,,0,0,0,,{\b1}[indistinct shouting]{\b0}
+Dialogue: 1,0:04:18.56,0:04:20.06,Default,,0,0,0,,{\b1}[beeping]{\b0}
+Dialogue: 1,0:04:20.10,0:04:21.44,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:04:21.48,0:04:23.48,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:04:25.11,0:04:26.15,Default,,0,0,0,,{\b1}[camera shutter clicking]{\b0}
+Dialogue: 1,0:04:26.19,0:04:28.28,Default,,0,0,0,,{\b1}[YANG CHENG] [gasps]\NExcuse me?{\b0}
+Dialogue: 1,0:04:28.32,0:04:29.82,Default,,0,0,0,,{\b1}What are you doing?{\b0}
+Dialogue: 1,0:04:30.40,0:04:31.49,Default,,0,0,0,,{\b1}Interacting?{\b0}
+Dialogue: 1,0:04:31.53,0:04:33.12,Default,,0,0,0,,{\b1}It says, "Interactive Event."{\b0}
+Dialogue: 1,0:04:33.16,0:04:34.49,Default,,0,0,0,,{\b1}But...{\b0}
+Dialogue: 1,0:04:34.53,0:04:35.70,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:04:35.74,0:04:37.29,Default,,0,0,0,,{\b1}You hated it.{\b0}
+Dialogue: 1,0:04:37.33,0:04:39.00,Default,,0,0,0,,{\b1}Sometimes you've just\Ngotta take what you can get.{\b0}
+Dialogue: 1,0:04:39.04,0:04:41.71,Default,,0,0,0,,{\b1}And I wanna give you\Na few notes.{\b0}
+Dialogue: 1,0:04:41.75,0:04:43.04,Default,,0,0,0,,{\b1}See these guys?{\b0}
+Dialogue: 1,0:04:43.08,0:04:44.59,Default,,0,0,0,,{\b1}Special effects\Nand light-up costumes.{\b0}
+Dialogue: 1,0:04:44.63,0:04:46.46,Default,,0,0,0,,{\b1}And you're in, what,\Na low-budget cosplay?{\b0}
+Dialogue: 1,0:04:46.50,0:04:49.05,Default,,0,0,0,,{\b1}Stop being such a tryhard and\Nstick to your classic stuff.{\b0}
+Dialogue: 1,0:04:49.09,0:04:51.93,Default,,0,0,0,,{\b1}-[XIA QING] Pomelo!\N-[POMELO] Oh, that's my sister.{\b0}
+Dialogue: 1,0:04:51.97,0:04:53.05,Default,,0,0,0,,{\b1}[POMELO]\NI'll see you next time.{\b0}
+Dialogue: 1,0:04:53.09,0:04:54.43,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:04:54.47,0:04:55.64,Default,,0,0,0,,{\b1}[XIA QING]\NDid you have fun at the show?{\b0}
+Dialogue: 1,0:04:55.68,0:04:57.39,Default,,0,0,0,,{\b1}-[POMELO] I guess.\N-[gasps]{\b0}
+Dialogue: 1,0:04:57.43,0:04:59.02,Default,,0,0,0,,{\b1}Is that E-Soul who you were\Njust talking to over there?{\b0}
+Dialogue: 1,0:04:59.06,0:05:00.31,Default,,0,0,0,,{\b1}-[POMELO] Mm-hm.\N-[YANG CHENG] Xia... Xia Qing!{\b0}
+Dialogue: 1,0:05:00.35,0:05:01.52,Default,,0,0,0,,{\b1}Hi.{\b0}
+Dialogue: 1,0:05:01.56,0:05:03.27,Default,,0,0,0,,{\b1}Excuse me,\Ndo you have a minute?{\b0}
+Dialogue: 1,0:05:03.31,0:05:05.52,Default,,0,0,0,,{\b1}E-Soul?\NI'm Pomelo's sister.{\b0}
+Dialogue: 1,0:05:05.57,0:05:07.99,Default,,0,0,0,,{\b1}My brother always tells us\Nhow much he loves your show.{\b0}
+Dialogue: 1,0:05:08.03,0:05:12.45,Default,,0,0,0,,{\b1}-[POMELO] No, I don't.\N-Uh, so, I have a favor to ask.{\b0}
+Dialogue: 1,0:05:12.49,0:05:14.16,Default,,0,0,0,,{\b1}Are you free tomorrow?{\b0}
+Dialogue: 1,0:05:14.20,0:05:15.45,Default,,0,0,0,,{\b1}I'd like to meet.{\b0}
+Dialogue: 1,0:05:15.49,0:05:17.66,Default,,0,0,0,,{\b1}Alone, if you don't mind.{\b0}
+Dialogue: 1,0:05:19.12,0:05:20.50,Default,,0,0,0,,{\b1}[Rock chuckles]{\b0}
+Dialogue: 1,0:05:20.54,0:05:22.12,Default,,0,0,0,,{\b1}[ROCK] Well, look at you,\Nmaking progress!{\b0}
+Dialogue: 1,0:05:22.17,0:05:23.21,Default,,0,0,0,,{\b1}Sounds like a date to me.{\b0}
+Dialogue: 1,0:05:23.25,0:05:25.33,Default,,0,0,0,,{\b1}-Not really.\N-Hm?{\b0}
+Dialogue: 1,0:05:25.38,0:05:27.09,Default,,0,0,0,,{\b1}[YANG CHENG]\NI was still wearing the mask.{\b0}
+Dialogue: 1,0:05:27.13,0:05:30.09,Default,,0,0,0,,{\b1}Even if it was a date,\Nit's E-Soul she asked, not me.{\b0}
+Dialogue: 1,0:05:30.13,0:05:31.38,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:05:31.42,0:05:33.18,Default,,0,0,0,,{\b1}Just tell the girl the truth.{\b0}
+Dialogue: 1,0:05:33.22,0:05:35.18,Default,,0,0,0,,{\b1}-Say wha...?\N-Don't be embarrassed.{\b0}
+Dialogue: 1,0:05:35.22,0:05:37.72,Default,,0,0,0,,{\b1}Is working a kids' show\Nreally that bad?{\b0}
+Dialogue: 1,0:05:37.76,0:05:39.10,Default,,0,0,0,,{\b1}Be confident.{\b0}
+Dialogue: 1,0:05:39.14,0:05:41.56,Default,,0,0,0,,{\b1}Let her see who you really are.\NI know.{\b0}
+Dialogue: 1,0:05:41.60,0:05:43.35,Default,,0,0,0,,{\b1}Invite her over here\Nand confess.{\b0}
+Dialogue: 1,0:05:43.39,0:05:45.44,Default,,0,0,0,,{\b1}See?\NGot just the spot.{\b0}
+Dialogue: 1,0:05:45.48,0:05:48.48,Default,,0,0,0,,{\b1}Every couple who confesses\Nat that table gets together.{\b0}
+Dialogue: 1,0:05:48.52,0:05:51.32,Default,,0,0,0,,{\b1}People say it's blessed\Nwith some kinda romantic magic.{\b0}
+Dialogue: 1,0:05:51.36,0:05:53.07,Default,,0,0,0,,{\b1}It's won me loads of business!{\b0}
+Dialogue: 1,0:05:53.78,0:05:56.87,Default,,0,0,0,,{\b1}In this world, as long as\Npeople are willing to believe,{\b0}
+Dialogue: 1,0:05:56.91,0:05:58.58,Default,,0,0,0,,{\b1}there's no dream\Nthat's too big.{\b0}
+Dialogue: 1,0:05:58.62,0:06:00.25,Default,,0,0,0,,{\b1}-[bells jingle]\N-[DA HU] Hey!{\b0}
+Dialogue: 1,0:06:00.29,0:06:02.54,Default,,0,0,0,,{\b1}-Deliveries are done.\N-Where's this month's pay?{\b0}
+Dialogue: 1,0:06:02.58,0:06:04.29,Default,,0,0,0,,{\b1}After the complaints\NI've received,{\b0}
+Dialogue: 1,0:06:04.33,0:06:06.67,Default,,0,0,0,,{\b1}you have the gall\Nto come in and ask for pay?{\b0}
+Dialogue: 1,0:06:06.71,0:06:08.34,Default,,0,0,0,,{\b1}-Get gone and stay gone.\N-[scoffs]{\b0}
+Dialogue: 1,0:06:08.38,0:06:10.38,Default,,0,0,0,,{\b1}You have no one\Nto run delivery.{\b0}
+Dialogue: 1,0:06:10.42,0:06:11.88,Default,,0,0,0,,{\b1}[chuckles]\NYes, I do.{\b0}
+Dialogue: 1,0:06:11.92,0:06:13.84,Default,,0,0,0,,{\b1}-My guy's right there.\N-Huh?{\b0}
+Dialogue: 1,0:06:13.88,0:06:15.09,Default,,0,0,0,,{\b1}Uh? Uh?{\b0}
+Dialogue: 1,0:06:15.14,0:06:16.72,Default,,0,0,0,,{\b1}Me?{\b0}
+Dialogue: 1,0:06:17.55,0:06:18.97,Default,,0,0,0,,{\b1}Catch!{\b0}
+Dialogue: 1,0:06:19.01,0:06:20.01,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:06:20.06,0:06:22.56,Default,,0,0,0,,{\b1}[chuckles]\NNice costume.{\b0}
+Dialogue: 1,0:06:22.60,0:06:24.77,Default,,0,0,0,,{\b1}You think\Nthat makes you a hero?{\b0}
+Dialogue: 1,0:06:25.64,0:06:27.27,Default,,0,0,0,,{\b1}[spitting]{\b0}
+Dialogue: 1,0:06:30.90,0:06:32.44,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:06:33.40,0:06:34.82,Default,,0,0,0,,{\b1}[car revving]{\b0}
+Dialogue: 1,0:06:36.78,0:06:38.12,Default,,0,0,0,,{\b1}[MAN 5A]\NWho the hell is at the door?{\b0}
+Dialogue: 1,0:06:38.16,0:06:39.78,Default,,0,0,0,,{\b1}Thank you for your business.{\b0}
+Dialogue: 1,0:06:39.83,0:06:41.91,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:06:45.58,0:06:47.42,Default,,0,0,0,,{\b1}[crickets chirping]{\b0}
+Dialogue: 1,0:06:49.00,0:06:50.88,Default,,0,0,0,,{\b1}[crackles]{\b0}
+Dialogue: 1,0:06:50.92,0:06:52.55,Default,,0,0,0,,{\b1}[deep breath]{\b0}
+Dialogue: 1,0:06:52.59,0:06:55.05,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:06:56.80,0:06:58.84,Default,,0,0,0,,{\b1}-[groans]\N-[crackles]{\b0}
+Dialogue: 1,0:07:00.35,0:07:01.68,Default,,0,0,0,,{\b1}Uh.{\b0}
+Dialogue: 1,0:07:01.72,0:07:03.85,Default,,0,0,0,,{\b1}[YANG CHENG]\NEver since my parents died,{\b0}
+Dialogue: 1,0:07:03.89,0:07:06.35,Default,,0,0,0,,{\b1}my Trust Value\Nhas remained at zero.{\b0}
+Dialogue: 1,0:07:07.35,0:07:08.94,Default,,0,0,0,,{\b1}In this world,{\b0}
+Dialogue: 1,0:07:08.98,0:07:11.73,Default,,0,0,0,,{\b1}nothing makes your life harder\Nthan having low trust.{\b0}
+Dialogue: 1,0:07:11.77,0:07:14.69,Default,,0,0,0,,{\b1}Becoming a hero like E-Soul\Nwould be impossible.{\b0}
+Dialogue: 1,0:07:14.74,0:07:17.28,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:07:17.32,0:07:19.53,Default,,0,0,0,,{\b1}But I still hold onto my dream.{\b0}
+Dialogue: 1,0:07:19.57,0:07:21.28,Default,,0,0,0,,{\b1}One day...{\b0}
+Dialogue: 1,0:07:21.33,0:07:23.33,Default,,0,0,0,,{\b1}I hope I'll meet you again.{\b0}
+Dialogue: 1,0:07:24.75,0:07:26.54,Default,,0,0,0,,{\b1}[birds chirping]{\b0}
+Dialogue: 1,0:07:27.00,0:07:28.58,Default,,0,0,0,,{\b1}[cutlery clanking]{\b0}
+Dialogue: 1,0:07:28.63,0:07:29.92,Default,,0,0,0,,{\b1}-[door opens]\N-[bells jingle]{\b0}
+Dialogue: 1,0:07:29.96,0:07:31.38,Default,,0,0,0,,{\b1}Hello!{\b0}
+Dialogue: 1,0:07:32.13,0:07:33.80,Default,,0,0,0,,{\b1}Oh, wow.{\b0}
+Dialogue: 1,0:07:33.84,0:07:36.05,Default,,0,0,0,,{\b1}-Is that for me?\N-Mm-hm. -Thanks.{\b0}
+Dialogue: 1,0:07:36.09,0:07:38.09,Default,,0,0,0,,{\b1}And thanks for agreeing\Nto meet with me.{\b0}
+Dialogue: 1,0:07:38.14,0:07:39.97,Default,,0,0,0,,{\b1}Pomelo talks about you\Nall the time,{\b0}
+Dialogue: 1,0:07:40.01,0:07:41.26,Default,,0,0,0,,{\b1}you're his favorite.{\b0}
+Dialogue: 1,0:07:41.31,0:07:43.14,Default,,0,0,0,,{\b1}That's why I asked you\Nto come here.{\b0}
+Dialogue: 1,0:07:43.18,0:07:44.89,Default,,0,0,0,,{\b1}-To see if you could\Nhelp him out. -[slurps]{\b0}
+Dialogue: 1,0:07:44.93,0:07:46.47,Default,,0,0,0,,{\b1}[coughs]{\b0}
+Dialogue: 1,0:07:47.02,0:07:49.65,Default,,0,0,0,,{\b1}-Mm-hm.\N-My brother is lonely.{\b0}
+Dialogue: 1,0:07:49.69,0:07:51.48,Default,,0,0,0,,{\b1}He doesn't have any friends.{\b0}
+Dialogue: 1,0:07:51.52,0:07:52.73,Default,,0,0,0,,{\b1}He just stays at home.{\b0}
+Dialogue: 1,0:07:52.77,0:07:54.11,Default,,0,0,0,,{\b1}But when I saw\Nyou two chatting,{\b0}
+Dialogue: 1,0:07:54.15,0:07:55.65,Default,,0,0,0,,{\b1}he looked so happy!{\b0}
+Dialogue: 1,0:07:55.69,0:07:57.28,Default,,0,0,0,,{\b1}Could you be his friend?{\b0}
+Dialogue: 1,0:07:57.32,0:07:58.49,Default,,0,0,0,,{\b1}I'll pay you!{\b0}
+Dialogue: 1,0:07:58.53,0:08:00.37,Default,,0,0,0,,{\b1}-Uh-huh.\N-[XIA QING] You mean it?{\b0}
+Dialogue: 1,0:08:00.41,0:08:02.24,Default,,0,0,0,,{\b1}[XIA QING]\NWow, thanks so much!{\b0}
+Dialogue: 1,0:08:02.28,0:08:03.74,Default,,0,0,0,,{\b1}[Yang Cheng sighs]{\b0}
+Dialogue: 1,0:08:03.78,0:08:05.33,Default,,0,0,0,,{\b1}[elephants trumpeting]{\b0}
+Dialogue: 1,0:08:05.37,0:08:07.12,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:08:07.16,0:08:08.54,Default,,0,0,0,,{\b1}[chewing]{\b0}
+Dialogue: 1,0:08:08.58,0:08:10.21,Default,,0,0,0,,{\b1}[YANG CHENG]\NUh...so,{\b0}
+Dialogue: 1,0:08:10.25,0:08:11.67,Default,,0,0,0,,{\b1}I was hoping we could talk.{\b0}
+Dialogue: 1,0:08:11.71,0:08:12.92,Default,,0,0,0,,{\b1}You down?{\b0}
+Dialogue: 1,0:08:12.96,0:08:14.63,Default,,0,0,0,,{\b1}I know my sister set this up.{\b0}
+Dialogue: 1,0:08:14.67,0:08:16.67,Default,,0,0,0,,{\b1}Tell her I'm okay.\NGood grief.{\b0}
+Dialogue: 1,0:08:16.71,0:08:18.01,Default,,0,0,0,,{\b1}[Yang Cheng sighs]{\b0}
+Dialogue: 1,0:08:18.05,0:08:19.68,Default,,0,0,0,,{\b1}[YANG CHENG]\NIt's just for an hour.{\b0}
+Dialogue: 1,0:08:19.72,0:08:20.89,Default,,0,0,0,,{\b1}-[YANG CHENG] Try to cooperate.\N-[Pomelo groans]{\b0}
+Dialogue: 1,0:08:20.93,0:08:21.97,Default,,0,0,0,,{\b1}I still have to go to training.{\b0}
+Dialogue: 1,0:08:22.01,0:08:23.22,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:08:23.26,0:08:24.51,Default,,0,0,0,,{\b1}For what?{\b0}
+Dialogue: 1,0:08:24.56,0:08:25.76,Default,,0,0,0,,{\b1}[YANG CHENG]\NE-Soul's big event.{\b0}
+Dialogue: 1,0:08:25.81,0:08:27.31,Default,,0,0,0,,{\b1}You're doing the anniversary?{\b0}
+Dialogue: 1,0:08:27.35,0:08:28.94,Default,,0,0,0,,{\b1}[YANG CHENG]\NAnd I could use your help.{\b0}
+Dialogue: 1,0:08:28.98,0:08:30.81,Default,,0,0,0,,{\b1}Even though you ruined\Nmy last show.{\b0}
+Dialogue: 1,0:08:30.85,0:08:32.56,Default,,0,0,0,,{\b1}Don't say?\NThen let's talk.{\b0}
+Dialogue: 1,0:08:32.61,0:08:33.61,Default,,0,0,0,,{\b1}Hm?{\b0}
+Dialogue: 1,0:08:33.65,0:08:35.32,Default,,0,0,0,,{\b1}[YANG CHENG]\NUh...hm?{\b0}
+Dialogue: 1,0:08:35.36,0:08:38.03,Default,,0,0,0,,{\b1}You mentioned that the other\Nactors' costumes light up.{\b0}
+Dialogue: 1,0:08:38.07,0:08:40.32,Default,,0,0,0,,{\b1}Well, now mine can, too!{\b0}
+Dialogue: 1,0:08:40.36,0:08:42.28,Default,,0,0,0,,{\b1}Look, pauldrons, a mask.{\b0}
+Dialogue: 1,0:08:42.32,0:08:43.99,Default,,0,0,0,,{\b1}It's a light show!\NSweet, huh?{\b0}
+Dialogue: 1,0:08:44.03,0:08:45.28,Default,,0,0,0,,{\b1}It's cool.{\b0}
+Dialogue: 1,0:08:45.33,0:08:46.87,Default,,0,0,0,,{\b1}But it was still better before.{\b0}
+Dialogue: 1,0:08:46.91,0:08:48.00,Default,,0,0,0,,{\b1}Uh?{\b0}
+Dialogue: 1,0:08:48.04,0:08:49.41,Default,,0,0,0,,{\b1}You're kidding me.{\b0}
+Dialogue: 1,0:08:49.46,0:08:53.17,Default,,0,0,0,,{\b1}The issue is,\Nthis stuff is fake.{\b0}
+Dialogue: 1,0:08:53.21,0:08:54.59,Default,,0,0,0,,{\b1}Ah?{\b0}
+Dialogue: 1,0:08:54.88,0:08:56.84,Default,,0,0,0,,{\b1}An actor's job\Nis to pretend, isn't it?{\b0}
+Dialogue: 1,0:08:56.88,0:08:59.34,Default,,0,0,0,,{\b1}It didn't used to feel like\Nyou were pretending.{\b0}
+Dialogue: 1,0:08:59.38,0:09:01.80,Default,,0,0,0,,{\b1}Of course, I was.\NI don't have powers.{\b0}
+Dialogue: 1,0:09:01.84,0:09:03.55,Default,,0,0,0,,{\b1}You used to just be him!{\b0}
+Dialogue: 1,0:09:03.59,0:09:05.47,Default,,0,0,0,,{\b1}Then tell me how I did that.{\b0}
+Dialogue: 1,0:09:05.51,0:09:06.85,Default,,0,0,0,,{\b1}I'm writing it all down.{\b0}
+Dialogue: 1,0:09:06.89,0:09:08.06,Default,,0,0,0,,{\b1}Well, I don't know.{\b0}
+Dialogue: 1,0:09:08.10,0:09:10.81,Default,,0,0,0,,{\b1}-You just had the vibe.\N-[sighs]{\b0}
+Dialogue: 1,0:09:10.85,0:09:12.06,Default,,0,0,0,,{\b1}I "had the vibe."{\b0}
+Dialogue: 1,0:09:12.10,0:09:13.81,Default,,0,0,0,,{\b1}[POMELO]\NI'm always right about vibes!{\b0}
+Dialogue: 1,0:09:13.86,0:09:16.73,Default,,0,0,0,,{\b1}Like you, "crushing on\Nmy sister" vibes, to the max.{\b0}
+Dialogue: 1,0:09:16.77,0:09:18.86,Default,,0,0,0,,{\b1}Whoa, whoa, whoa!\NKeep your voice down!{\b0}
+Dialogue: 1,0:09:18.90,0:09:20.69,Default,,0,0,0,,{\b1}If you didn't like her,\Nthen you wouldn't have{\b0}
+Dialogue: 1,0:09:20.74,0:09:22.41,Default,,0,0,0,,{\b1}hidden your face\Nwhen she came to get me.{\b0}
+Dialogue: 1,0:09:22.45,0:09:23.91,Default,,0,0,0,,{\b1}[YANG CHENG]\NYou!{\b0}
+Dialogue: 1,0:09:23.95,0:09:25.91,Default,,0,0,0,,{\b1}You better keep that a secret.{\b0}
+Dialogue: 1,0:09:26.66,0:09:27.91,Default,,0,0,0,,{\b1}Then...{\b0}
+Dialogue: 1,0:09:27.95,0:09:29.75,Default,,0,0,0,,{\b1}take me to see E-Soul!{\b0}
+Dialogue: 1,0:09:29.79,0:09:31.33,Default,,0,0,0,,{\b1}[birds chirping]{\b0}
+Dialogue: 1,0:09:31.37,0:09:33.75,Default,,0,0,0,,{\b1}-Fine!\N-And buy me bubble tea!{\b0}
+Dialogue: 1,0:09:33.79,0:09:35.09,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:09:35.13,0:09:36.96,Default,,0,0,0,,{\b1}-Let's go.\N-[laughs]{\b0}
+Dialogue: 1,0:09:37.00,0:09:38.46,Default,,0,0,0,,{\b1}[metal clanking]{\b0}
+Dialogue: 1,0:09:38.51,0:09:39.80,Default,,0,0,0,,{\b1}[YANG CHENG]\NMG Amusement Park's{\b0}
+Dialogue: 1,0:09:39.84,0:09:42.34,Default,,0,0,0,,{\b1}fifth generation\NE-Soul costume.{\b0}
+Dialogue: 1,0:09:42.38,0:09:44.55,Default,,0,0,0,,{\b1}It generates\Nits own electricity.{\b0}
+Dialogue: 1,0:09:44.59,0:09:45.80,Default,,0,0,0,,{\b1}[crackles]{\b0}
+Dialogue: 1,0:09:45.85,0:09:48.14,Default,,0,0,0,,{\b1}-[gasps]\N-This is our research lab.{\b0}
+Dialogue: 1,0:09:48.18,0:09:50.52,Default,,0,0,0,,{\b1}As a fourth-year, you'll spend\Na lot of time here.{\b0}
+Dialogue: 1,0:09:50.56,0:09:52.60,Default,,0,0,0,,{\b1}Next, I'll show you\Nour lecture rooms.{\b0}
+Dialogue: 1,0:09:52.64,0:09:54.14,Default,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:09:54.19,0:09:55.77,Default,,0,0,0,,{\b1}[slurping]{\b0}
+Dialogue: 1,0:09:55.81,0:09:57.65,Default,,0,0,0,,{\b1}I still don't think it matters\Nwhat costume you wear.{\b0}
+Dialogue: 1,0:09:57.69,0:09:59.11,Default,,0,0,0,,{\b1}Yeah, I know.{\b0}
+Dialogue: 1,0:09:59.15,0:10:00.65,Default,,0,0,0,,{\b1}What matters is...{\b0}
+Dialogue: 1,0:10:00.69,0:10:03.07,Default,,0,0,0,,{\b1}[TOGETHER] The justice\Nand courage in your heart!{\b0}
+Dialogue: 1,0:10:03.11,0:10:04.41,Default,,0,0,0,,{\b1}We'll see you soon, okay?{\b0}
+Dialogue: 1,0:10:04.45,0:10:05.37,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:10:05.41,0:10:06.70,Default,,0,0,0,,{\b1}[YANG CHENG]\NGreat!{\b0}
+Dialogue: 1,0:10:06.74,0:10:08.78,Default,,0,0,0,,{\b1}I heard from Pomelo...{\b0}
+Dialogue: 1,0:10:08.83,0:10:10.45,Default,,0,0,0,,{\b1}that you like Lucky Cyan?{\b0}
+Dialogue: 1,0:10:10.50,0:10:12.79,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:10:13.54,0:10:14.71,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:10:14.75,0:10:16.79,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:10:16.83,0:10:18.79,Default,,0,0,0,,{\b1}[YANG CHENG] After I make it\Nto the next round,{\b0}
+Dialogue: 1,0:10:18.84,0:10:21.05,Default,,0,0,0,,{\b1}I'll ask her\Nto go to the concert.{\b0}
+Dialogue: 1,0:10:21.09,0:10:23.01,Default,,0,0,0,,{\b1}And then...{\b0}
+Dialogue: 1,0:10:23.05,0:10:25.09,Default,,0,0,0,,{\b1}I'll tell her who I really am.{\b0}
+Dialogue: 1,0:10:25.14,0:10:26.97,Default,,0,0,0,,{\b1}[MALE MG ENTRANCE VOICE 5A]\NWelcome to MG!{\b0}
+Dialogue: 1,0:10:27.01,0:10:29.60,Default,,0,0,0,,{\b1}This is the headquarters\Nof Mighty Glory!{\b0}
+Dialogue: 1,0:10:29.64,0:10:31.22,Default,,0,0,0,,{\b1}Thanks for waiting.{\b0}
+Dialogue: 1,0:10:31.27,0:10:33.52,Default,,0,0,0,,{\b1}I'll be running\Nour competition today.{\b0}
+Dialogue: 1,0:10:33.56,0:10:35.27,Default,,0,0,0,,{\b1}Behind me\Nare the three professionals{\b0}
+Dialogue: 1,0:10:35.31,0:10:36.52,Default,,0,0,0,,{\b1}that will be judging you.{\b0}
+Dialogue: 1,0:10:36.56,0:10:38.15,Default,,0,0,0,,{\b1}Mr. Lu Yang, who you might know{\b0}
+Dialogue: 1,0:10:38.19,0:10:40.52,Default,,0,0,0,,{\b1}from his work\Nas a journalist and critic.{\b0}
+Dialogue: 1,0:10:40.57,0:10:42.74,Default,,0,0,0,,{\b1}Miss Marina,\Nthree-time recipient{\b0}
+Dialogue: 1,0:10:42.78,0:10:45.07,Default,,0,0,0,,{\b1}of the Hero Commission's Award\Nfor Public Welfare.{\b0}
+Dialogue: 1,0:10:45.11,0:10:47.66,Default,,0,0,0,,{\b1}And the young entrepreneur,\NShang Chao!{\b0}
+Dialogue: 1,0:10:48.45,0:10:50.78,Default,,0,0,0,,{\b1}Give your illustrious judges\Na warm welcome.{\b0}
+Dialogue: 1,0:10:50.83,0:10:52.66,Default,,0,0,0,,{\b1}[crowd applauding]{\b0}
+Dialogue: 1,0:10:52.70,0:10:55.33,Default,,0,0,0,,{\b1}[MALE MG C-SUITE 5A] All right!\NTime for the preliminary round.{\b0}
+Dialogue: 1,0:10:55.37,0:10:56.58,Default,,0,0,0,,{\b1}Good luck, gentlemen.{\b0}
+Dialogue: 1,0:10:56.63,0:10:58.25,Default,,0,0,0,,{\b1}May the best performer win!{\b0}
+Dialogue: 1,0:10:58.92,0:11:00.46,Default,,0,0,0,,{\b1}[MALE HOST 5A]\NFrom the Golden Coast,{\b0}
+Dialogue: 1,0:11:00.50,0:11:02.05,Default,,0,0,0,,{\b1}we have an actor\Nwith three years of experience{\b0}
+Dialogue: 1,0:11:02.09,0:11:04.22,Default,,0,0,0,,{\b1}playing E-Soul\Nat a children's theater.{\b0}
+Dialogue: 1,0:11:04.26,0:11:07.59,Default,,0,0,0,,{\b1}Welcome contestant\Nnumber four to the stage!{\b0}
+Dialogue: 1,0:11:09.22,0:11:10.80,Default,,0,0,0,,{\b1}Excellent work all around.{\b0}
+Dialogue: 1,0:11:10.85,0:11:12.10,Default,,0,0,0,,{\b1}The votes have been tallied.{\b0}
+Dialogue: 1,0:11:12.14,0:11:13.68,Default,,0,0,0,,{\b1}Our top three performers are...{\b0}
+Dialogue: 1,0:11:13.72,0:11:17.02,Default,,0,0,0,,{\b1}contestants two, four,\Nand fourteen.{\b0}
+Dialogue: 1,0:11:17.06,0:11:18.23,Default,,0,0,0,,{\b1}In just a moment,{\b0}
+Dialogue: 1,0:11:18.27,0:11:20.23,Default,,0,0,0,,{\b1}we'll announce\Nthe judges' decision.{\b0}
+Dialogue: 1,0:11:21.90,0:11:24.03,Default,,0,0,0,,{\b1}[deep breath]{\b0}
+Dialogue: 1,0:11:24.07,0:11:25.44,Default,,0,0,0,,{\b1}[gulps]{\b0}
+Dialogue: 1,0:11:25.49,0:11:27.49,Default,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:11:28.11,0:11:31.08,Default,,0,0,0,,{\b1}[ROCK] He has zero trust\Ndon't bother.{\b0}
+Dialogue: 1,0:11:31.91,0:11:33.70,Default,,0,0,0,,{\b1}[MALE HOST 5A]\NThe results are in.{\b0}
+Dialogue: 1,0:11:33.74,0:11:35.96,Default,,0,0,0,,{\b1}And the two performers\Nadvancing to the next round are{\b0}
+Dialogue: 1,0:11:36.00,0:11:38.58,Default,,0,0,0,,{\b1}contestants two and fourteen!{\b0}
+Dialogue: 1,0:11:38.63,0:11:41.79,Default,,0,0,0,,{\b1}Join me in giving our winners\Na round of applause!{\b0}
+Dialogue: 1,0:11:41.84,0:11:43.59,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:11:43.63,0:11:45.47,Default,,0,0,0,,{\b1}[unlocking door]{\b0}
+Dialogue: 1,0:11:45.51,0:11:47.42,Default,,0,0,0,,{\b1}[door opens]{\b0}
+Dialogue: 1,0:11:47.47,0:11:49.14,Default,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:11:49.18,0:11:51.51,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:11:53.72,0:11:55.27,Default,,0,0,0,,{\b1}Ah?{\b0}
+Dialogue: 1,0:11:57.89,0:12:00.10,Default,,0,0,0,,{\b1}[SHANG CHAO] Xia Qing?\NWhy are you here?{\b0}
+Dialogue: 1,0:12:00.15,0:12:02.06,Default,,0,0,0,,{\b1}Right back atcha.\NSmall world.{\b0}
+Dialogue: 1,0:12:02.11,0:12:03.77,Default,,0,0,0,,{\b1}They invited me\Nto judge the contest.{\b0}
+Dialogue: 1,0:12:03.82,0:12:05.57,Default,,0,0,0,,{\b1}-[XIA QING] Wow!\N-[Yang Cheng gasps]{\b0}
+Dialogue: 1,0:12:05.61,0:12:06.90,Default,,0,0,0,,{\b1}[Yang Cheng sighs]{\b0}
+Dialogue: 1,0:12:06.94,0:12:08.49,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:12:08.53,0:12:10.78,Default,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:12:15.29,0:12:16.62,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:12:16.83,0:12:18.46,Default,,0,0,0,,{\b1}Hmph!{\b0}
+Dialogue: 1,0:12:25.38,0:12:27.34,Default,,0,0,0,,{\b1}[engine sputtering]{\b0}
+Dialogue: 1,0:12:28.34,0:12:29.80,Default,,0,0,0,,{\b1}[tires screech]{\b0}
+Dialogue: 1,0:12:30.68,0:12:31.84,Default,,0,0,0,,{\b1}-No!\N-[horn blowing]{\b0}
+Dialogue: 1,0:12:31.89,0:12:33.35,Default,,0,0,0,,{\b1}Not again!{\b0}
+Dialogue: 1,0:12:34.30,0:12:35.47,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:12:35.51,0:12:36.76,Default,,0,0,0,,{\b1}[coughs]{\b0}
+Dialogue: 1,0:12:36.81,0:12:38.52,Default,,0,0,0,,{\b1}We should've replaced\Nthe engine!{\b0}
+Dialogue: 1,0:12:38.56,0:12:39.69,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:12:39.73,0:12:42.11,Default,,0,0,0,,{\b1}Bro, we just lost our only job.{\b0}
+Dialogue: 1,0:12:42.15,0:12:43.86,Default,,0,0,0,,{\b1}And you know\Nwe're drowning in debt.{\b0}
+Dialogue: 1,0:12:43.90,0:12:45.02,Default,,0,0,0,,{\b1}Damn it all!{\b0}
+Dialogue: 1,0:12:45.07,0:12:46.53,Default,,0,0,0,,{\b1}Stupid bubble tea bitch.{\b0}
+Dialogue: 1,0:12:46.57,0:12:47.99,Default,,0,0,0,,{\b1}I'm gonna make him pay.{\b0}
+Dialogue: 1,0:12:48.03,0:12:50.90,Default,,0,0,0,,{\b1}[phone vibrating]{\b0}
+Dialogue: 1,0:12:50.95,0:12:52.20,Default,,0,0,0,,{\b1}What?{\b0}
+Dialogue: 1,0:12:52.24,0:12:53.41,Default,,0,0,0,,{\b1}[VOICE ON PHONE]\NI have a big order.{\b0}
+Dialogue: 1,0:12:53.45,0:12:54.62,Default,,0,0,0,,{\b1}Want it?{\b0}
+Dialogue: 1,0:12:54.91,0:12:56.29,Default,,0,0,0,,{\b1}Just how big?{\b0}
+Dialogue: 1,0:12:56.33,0:12:57.62,Default,,0,0,0,,{\b1}[VOICE ON PHONE]\NBig enough to keep you boys{\b0}
+Dialogue: 1,0:12:57.66,0:12:59.25,Default,,0,0,0,,{\b1}afloat for the rest\Nof your lives.{\b0}
+Dialogue: 1,0:12:59.29,0:13:00.71,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:13:00.75,0:13:02.13,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:13:02.17,0:13:03.67,Default,,0,0,0,,{\b1}[gulps]{\b0}
+Dialogue: 1,0:13:03.71,0:13:05.71,Default,,0,0,0,,{\b1}Right.\NSo, what's the job?{\b0}
+Dialogue: 1,0:13:05.75,0:13:06.88,Default,,0,0,0,,{\b1}[Voice on phone chuckles]{\b0}
+Dialogue: 1,0:13:07.09,0:13:08.47,Default,,0,0,0,,{\b1}[VOICE ON PHONE]\NWell...{\b0}
+Dialogue: 1,0:13:08.51,0:13:10.92,Default,,0,0,0,,{\b1}-you'll be delivering a person.\N-[gasps]{\b0}
+Dialogue: 1,0:13:11.76,0:13:14.51,Default,,0,0,0,,{\b1}[bell chimes]{\b0}
+Dialogue: 1,0:13:19.10,0:13:20.85,Default,,0,0,0,,{\b1}Oh!\NHey, there.{\b0}
+Dialogue: 1,0:13:20.89,0:13:23.10,Default,,0,0,0,,{\b1}Ah?\NHow goes it?{\b0}
+Dialogue: 1,0:13:24.73,0:13:25.94,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:13:25.98,0:13:27.27,Default,,0,0,0,,{\b1}While I have you...{\b0}
+Dialogue: 1,0:13:27.94,0:13:30.99,Default,,0,0,0,,{\b1}next month, there's\Na Lucky Cyan concert in town.{\b0}
+Dialogue: 1,0:13:31.61,0:13:33.49,Default,,0,0,0,,{\b1}Do you want to go with me?{\b0}
+Dialogue: 1,0:13:33.53,0:13:35.07,Default,,0,0,0,,{\b1}[YANG CHENG]\NHold on.{\b0}
+Dialogue: 1,0:13:35.12,0:13:36.95,Default,,0,0,0,,{\b1}Did you say Lucky Cyan?{\b0}
+Dialogue: 1,0:13:37.66,0:13:40.20,Default,,0,0,0,,{\b1}Yeah.\NShe's really popular.{\b0}
+Dialogue: 1,0:13:40.25,0:13:42.16,Default,,0,0,0,,{\b1}I was chatting\Nwith Shang Chao earlier.{\b0}
+Dialogue: 1,0:13:42.21,0:13:44.63,Default,,0,0,0,,{\b1}And I guess his dad\Ngave him some tickets.{\b0}
+Dialogue: 1,0:13:44.67,0:13:47.13,Default,,0,0,0,,{\b1}Do you want to go?\NIt would be fun.{\b0}
+Dialogue: 1,0:13:47.96,0:13:49.34,Default,,0,0,0,,{\b1}Of course!{\b0}
+Dialogue: 1,0:13:49.38,0:13:51.26,Default,,0,0,0,,{\b1}I'll have a VIP seat\Nwaiting just for you!{\b0}
+Dialogue: 1,0:13:51.30,0:13:53.97,Default,,0,0,0,,{\b1}Yang Cheng?\NYang Cheng?{\b0}
+Dialogue: 1,0:13:54.01,0:13:55.09,Default,,0,0,0,,{\b1}You wanna go?{\b0}
+Dialogue: 1,0:13:55.14,0:13:56.47,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:13:56.51,0:13:58.81,Default,,0,0,0,,{\b1}Well, you, uh...{\b0}
+Dialogue: 1,0:13:58.85,0:14:01.27,Default,,0,0,0,,{\b1}No thanks, I think I'll pass.{\b0}
+Dialogue: 1,0:14:01.81,0:14:03.69,Default,,0,0,0,,{\b1}I...{\b0}
+Dialogue: 1,0:14:03.73,0:14:05.81,Default,,0,0,0,,{\b1}I don't listen to Lucky Cyan.{\b0}
+Dialogue: 1,0:14:07.31,0:14:08.98,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:14:09.02,0:14:10.40,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:14:10.44,0:14:12.49,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:14:20.83,0:14:22.46,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:14:22.50,0:14:24.04,Default,,0,0,0,,{\b1}[POMELO]\NIs this where you've been?{\b0}
+Dialogue: 1,0:14:24.75,0:14:26.71,Default,,0,0,0,,{\b1}Sitting out with the garbage?{\b0}
+Dialogue: 1,0:14:26.75,0:14:28.34,Default,,0,0,0,,{\b1}[YANG CHENG]\NWe don't have any plans.{\b0}
+Dialogue: 1,0:14:28.38,0:14:29.84,Default,,0,0,0,,{\b1}Just go home.{\b0}
+Dialogue: 1,0:14:29.88,0:14:32.17,Default,,0,0,0,,{\b1}I was waiting for you,\Nand you didn't come.{\b0}
+Dialogue: 1,0:14:32.88,0:14:34.68,Default,,0,0,0,,{\b1}[YANG CHENG]\NI didn't advance, okay?{\b0}
+Dialogue: 1,0:14:34.72,0:14:36.30,Default,,0,0,0,,{\b1}I was ashamed.{\b0}
+Dialogue: 1,0:14:36.34,0:14:37.97,Default,,0,0,0,,{\b1}The anniversary's today.{\b0}
+Dialogue: 1,0:14:38.01,0:14:40.85,Default,,0,0,0,,{\b1}You're not even gonna\Ngo check it out?{\b0}
+Dialogue: 1,0:14:40.89,0:14:42.35,Default,,0,0,0,,{\b1}[Yang Cheng sighs]{\b0}
+Dialogue: 1,0:14:42.39,0:14:44.02,Default,,0,0,0,,{\b1}[YANG CHENG]\NWhat would be the point?{\b0}
+Dialogue: 1,0:14:44.06,0:14:47.02,Default,,0,0,0,,{\b1}It's not like E-Soul\Nwould notice me in the crowd.{\b0}
+Dialogue: 1,0:14:47.06,0:14:48.52,Default,,0,0,0,,{\b1}I had my shot to meet him,{\b0}
+Dialogue: 1,0:14:48.56,0:14:51.02,Default,,0,0,0,,{\b1}and I guess my best\Nwasn't good enough.{\b0}
+Dialogue: 1,0:14:52.07,0:14:53.74,Default,,0,0,0,,{\b1}[scoffs]{\b0}
+Dialogue: 1,0:14:53.78,0:14:56.32,Default,,0,0,0,,{\b1}And here I thought you wanted\Nto be a hero just like him.{\b0}
+Dialogue: 1,0:14:56.36,0:14:57.74,Default,,0,0,0,,{\b1}[YANG CHENG]\NYeah.{\b0}
+Dialogue: 1,0:14:57.78,0:14:59.41,Default,,0,0,0,,{\b1}That would be impossible.{\b0}
+Dialogue: 1,0:15:00.20,0:15:01.99,Default,,0,0,0,,{\b1}Hey, where are you going?{\b0}
+Dialogue: 1,0:15:02.04,0:15:04.16,Default,,0,0,0,,{\b1}[POMELO]\NWell, you broke your promise.{\b0}
+Dialogue: 1,0:15:04.21,0:15:06.16,Default,,0,0,0,,{\b1}So, I don't have to keep\Nyour secret anymore.{\b0}
+Dialogue: 1,0:15:06.21,0:15:07.96,Default,,0,0,0,,{\b1}[YANG CHENG] [sighs]\NWait.{\b0}
+Dialogue: 1,0:15:08.88,0:15:10.75,Default,,0,0,0,,{\b1}-Don't run off on your--\N-[thuds]{\b0}
+Dialogue: 1,0:15:10.79,0:15:11.96,Default,,0,0,0,,{\b1}[gagging]{\b0}
+Dialogue: 1,0:15:12.00,0:15:13.72,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:15:13.76,0:15:15.09,Default,,0,0,0,,{\b1}[Yang Cheng groans]{\b0}
+Dialogue: 1,0:15:15.13,0:15:17.64,Default,,0,0,0,,{\b1}[engine revving]{\b0}
+Dialogue: 1,0:15:17.68,0:15:19.60,Default,,0,0,0,,{\b1}[Yang Cheng groans]{\b0}
+Dialogue: 1,0:15:21.51,0:15:23.39,Default,,0,0,0,,{\b1}[Yang Cheng panting]{\b0}
+Dialogue: 1,0:15:24.23,0:15:27.48,Default,,0,0,0,,{\b1}Hey, we've got the kid.\NWhere to now?{\b0}
+Dialogue: 1,0:15:27.52,0:15:28.73,Default,,0,0,0,,{\b1}Shut him up!{\b0}
+Dialogue: 1,0:15:28.77,0:15:30.48,Default,,0,0,0,,{\b1}Bro, there's someone\Nfollowing us!{\b0}
+Dialogue: 1,0:15:30.52,0:15:32.02,Default,,0,0,0,,{\b1}Huh?\N[chuckles]{\b0}
+Dialogue: 1,0:15:32.07,0:15:33.82,Default,,0,0,0,,{\b1}[DA HU]\NMr. Bubble Tea.{\b0}
+Dialogue: 1,0:15:33.86,0:15:35.90,Default,,0,0,0,,{\b1}[Yang Cheng panting]{\b0}
+Dialogue: 1,0:15:36.78,0:15:38.28,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:15:38.32,0:15:40.83,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:15:42.49,0:15:44.37,Default,,0,0,0,,{\b1}[brakes squealing]{\b0}
+Dialogue: 1,0:15:44.41,0:15:46.58,Default,,0,0,0,,{\b1}[thudding]{\b0}
+Dialogue: 1,0:15:47.00,0:15:48.04,Default,,0,0,0,,{\b1}[Yang Cheng sighs]{\b0}
+Dialogue: 1,0:15:48.08,0:15:49.63,Default,,0,0,0,,{\b1}[Yang Cheng panting]{\b0}
+Dialogue: 1,0:15:49.67,0:15:50.96,Default,,0,0,0,,{\b1}[horns blowing]{\b0}
+Dialogue: 1,0:15:51.00,0:15:52.75,Default,,0,0,0,,{\b1}[YANG CHENG]\NSorry!{\b0}
+Dialogue: 1,0:15:53.84,0:15:55.01,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:15:55.05,0:15:56.59,Default,,0,0,0,,{\b1}Just don't give up, huh?{\b0}
+Dialogue: 1,0:15:56.63,0:15:57.63,Default,,0,0,0,,{\b1}Oh, shit.{\b0}
+Dialogue: 1,0:15:57.67,0:15:58.84,Default,,0,0,0,,{\b1}Stupid car!{\b0}
+Dialogue: 1,0:15:58.89,0:15:59.93,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:15:59.97,0:16:02.14,Default,,0,0,0,,{\b1}[tires screeching]{\b0}
+Dialogue: 1,0:16:02.89,0:16:04.39,Default,,0,0,0,,{\b1}[horns blowing]{\b0}
+Dialogue: 1,0:16:04.43,0:16:06.56,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:16:08.98,0:16:10.77,Default,,0,0,0,,{\b1}[tires screeching]{\b0}
+Dialogue: 1,0:16:12.52,0:16:14.07,Default,,0,0,0,,{\b1}[Yang Cheng grunting]{\b0}
+Dialogue: 1,0:16:14.11,0:16:16.11,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:16:22.12,0:16:23.49,Default,,0,0,0,,{\b1}You're gonna make a left soon.{\b0}
+Dialogue: 1,0:16:23.53,0:16:25.41,Default,,0,0,0,,{\b1}Once we hit the highway,\Nwe're good.{\b0}
+Dialogue: 1,0:16:25.45,0:16:27.00,Default,,0,0,0,,{\b1}[tires screeching]{\b0}
+Dialogue: 1,0:16:27.04,0:16:29.25,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:16:34.80,0:16:36.34,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:16:36.38,0:16:38.42,Default,,0,0,0,,{\b1}[tires screeching]{\b0}
+Dialogue: 1,0:16:40.26,0:16:42.14,Default,,0,0,0,,{\b1}[crashing]{\b0}
+Dialogue: 1,0:16:44.60,0:16:47.14,Default,,0,0,0,,{\b1}[MALE HOST 5A] And now,\Na speech from the hero himself!{\b0}
+Dialogue: 1,0:16:47.18,0:16:49.73,Default,,0,0,0,,{\b1}Please join me\Nin giving a round of applause{\b0}
+Dialogue: 1,0:16:49.77,0:16:53.11,Default,,0,0,0,,{\b1}to the legendary E-Soul!{\b0}
+Dialogue: 1,0:16:53.65,0:16:55.98,Default,,0,0,0,,{\b1}[Yang Cheng grunting]{\b0}
+Dialogue: 1,0:16:56.02,0:16:58.19,Default,,0,0,0,,{\b1}[Yang Cheng panting]{\b0}
+Dialogue: 1,0:16:58.78,0:17:00.53,Default,,0,0,0,,{\b1}[door opens]{\b0}
+Dialogue: 1,0:17:03.07,0:17:05.87,Default,,0,0,0,,{\b1}[Yang Cheng panting]{\b0}
+Dialogue: 1,0:17:05.91,0:17:07.37,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:17:08.20,0:17:09.87,Default,,0,0,0,,{\b1}[Yang Cheng grunts]{\b0}
+Dialogue: 1,0:17:10.83,0:17:13.58,Default,,0,0,0,,{\b1}[thumping]{\b0}
+Dialogue: 1,0:17:14.17,0:17:16.46,Default,,0,0,0,,{\b1}[OLD E-SOUL]\NJoining me on this stage.{\b0}
+Dialogue: 1,0:17:16.50,0:17:19.09,Default,,0,0,0,,{\b1}Are many different E-Souls.{\b0}
+Dialogue: 1,0:17:19.84,0:17:23.55,Default,,0,0,0,,{\b1}I think of our shared ideals\Nand aspirations,{\b0}
+Dialogue: 1,0:17:23.59,0:17:25.30,Default,,0,0,0,,{\b1}and I am grateful.{\b0}
+Dialogue: 1,0:17:27.02,0:17:28.72,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:17:29.56,0:17:32.23,Default,,0,0,0,,{\b1}[ER HU] [grunts]\NAh!{\b0}
+Dialogue: 1,0:17:32.27,0:17:33.86,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:17:35.11,0:17:37.23,Default,,0,0,0,,{\b1}[Yang Cheng panting]{\b0}
+Dialogue: 1,0:17:37.27,0:17:38.61,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:17:40.32,0:17:42.11,Default,,0,0,0,,{\b1}[grunting]{\b0}
+Dialogue: 1,0:17:42.15,0:17:44.16,Default,,0,0,0,,{\b1}[thumping]{\b0}
+Dialogue: 1,0:17:44.20,0:17:46.74,Default,,0,0,0,,{\b1}-[Yang Cheng panting]\N[chuckling]{\b0}
+Dialogue: 1,0:17:46.78,0:17:48.79,Default,,0,0,0,,{\b1}-Ugh!\N-Ugh!{\b0}
+Dialogue: 1,0:17:48.83,0:17:51.08,Default,,0,0,0,,{\b1}[OLD E-SOUL]\NPeople always ask me.{\b0}
+Dialogue: 1,0:17:51.12,0:17:53.71,Default,,0,0,0,,{\b1}After 34 years in the industry,{\b0}
+Dialogue: 1,0:17:53.75,0:17:57.34,Default,,0,0,0,,{\b1}why haven't I ever\Ntaken off my mask?{\b0}
+Dialogue: 1,0:17:57.38,0:17:59.88,Default,,0,0,0,,{\b1}Go to hell.\NYou wannabe hero!{\b0}
+Dialogue: 1,0:17:59.92,0:18:02.55,Default,,0,0,0,,{\b1}[BULLY 5A] You pathetic orphan!\NJust give up!{\b0}
+Dialogue: 1,0:18:02.59,0:18:04.05,Default,,0,0,0,,{\b1}[BULLY 5B] No one\Nwith a brain would believe{\b0}
+Dialogue: 1,0:18:04.09,0:18:05.93,Default,,0,0,0,,{\b1}in a zero-trust loser!{\b0}
+Dialogue: 1,0:18:05.97,0:18:08.06,Default,,0,0,0,,{\b1}-[all laughing] -You think\Nyou can be like E-Soul?{\b0}
+Dialogue: 1,0:18:08.10,0:18:09.81,Default,,0,0,0,,{\b1}Keep dreaming, dork!{\b0}
+Dialogue: 1,0:18:09.85,0:18:12.48,Default,,0,0,0,,{\b1}[OLD E-SOUL] Is there something\Nthat I'm hiding from?{\b0}
+Dialogue: 1,0:18:13.44,0:18:14.90,Default,,0,0,0,,{\b1}[Yang Cheng whimpering]{\b0}
+Dialogue: 1,0:18:14.94,0:18:17.40,Default,,0,0,0,,{\b1}[OLD E-SOUL] Am I unable\Nto face my true self?{\b0}
+Dialogue: 1,0:18:17.44,0:18:19.19,Default,,0,0,0,,{\b1}[YANG CHENG'S MOM]\NHappy birthday, sweetie!{\b0}
+Dialogue: 1,0:18:19.23,0:18:20.90,Default,,0,0,0,,{\b1}I know you'll grow up\Nto be brave{\b0}
+Dialogue: 1,0:18:20.94,0:18:22.82,Default,,0,0,0,,{\b1}like E-Soul someday.{\b0}
+Dialogue: 1,0:18:22.86,0:18:24.65,Default,,0,0,0,,{\b1}[OLD E-SOUL]\NOr maybe...{\b0}
+Dialogue: 1,0:18:24.70,0:18:27.66,Default,,0,0,0,,{\b1}I'm afraid of losing\Nsomeone else.{\b0}
+Dialogue: 1,0:18:28.95,0:18:31.62,Default,,0,0,0,,{\b1}Yes, I've had many chances{\b0}
+Dialogue: 1,0:18:31.66,0:18:33.58,Default,,0,0,0,,{\b1}to show my face.{\b0}
+Dialogue: 1,0:18:33.62,0:18:36.17,Default,,0,0,0,,{\b1}But it's more than a mask\Nthat I wear.{\b0}
+Dialogue: 1,0:18:36.21,0:18:38.13,Default,,0,0,0,,{\b1}It's a beacon of hope{\b0}
+Dialogue: 1,0:18:38.17,0:18:40.30,Default,,0,0,0,,{\b1}I will always carry.{\b0}
+Dialogue: 1,0:18:40.34,0:18:42.59,Default,,0,0,0,,{\b1}That you have allowed me\Nto carry.{\b0}
+Dialogue: 1,0:18:42.63,0:18:44.01,Default,,0,0,0,,{\b1}Ugh!\N[coughs]{\b0}
+Dialogue: 1,0:18:44.05,0:18:46.09,Default,,0,0,0,,{\b1}[OLD E-SOUL]\NIt's a constant reminder...{\b0}
+Dialogue: 1,0:18:46.13,0:18:48.30,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:18:48.51,0:18:50.43,Default,,0,0,0,,{\b1}Finish him.{\b0}
+Dialogue: 1,0:18:50.47,0:18:52.68,Default,,0,0,0,,{\b1}[chuckles]\NAh!{\b0}
+Dialogue: 1,0:18:52.72,0:18:53.98,Default,,0,0,0,,{\b1}[OLD E-SOUL]\N...to cherish{\b0}
+Dialogue: 1,0:18:54.02,0:18:56.52,Default,,0,0,0,,{\b1}the justice and courage.{\b0}
+Dialogue: 1,0:18:57.35,0:18:59.73,Default,,0,0,0,,{\b1}That you carry in your hearts.{\b0}
+Dialogue: 1,0:19:00.19,0:19:01.98,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:19:02.73,0:19:04.74,Default,,0,0,0,,{\b1}[both scream]{\b0}
+Dialogue: 1,0:19:04.78,0:19:06.49,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:19:06.53,0:19:08.74,Default,,0,0,0,,{\b1}[POMELO] It didn't used to feel\Nlike you were pretending.{\b0}
+Dialogue: 1,0:19:08.78,0:19:10.91,Default,,0,0,0,,{\b1}[roars]\N[electricity crackling]{\b0}
+Dialogue: 1,0:19:10.95,0:19:12.87,Default,,0,0,0,,{\b1}[groaning]{\b0}
+Dialogue: 1,0:19:13.54,0:19:14.75,Default,,0,0,0,,{\b1}Ugh!{\b0}
+Dialogue: 1,0:19:14.79,0:19:16.33,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:16.37,0:19:17.71,Default,,0,0,0,,{\b1}Ah!{\b0}
+Dialogue: 1,0:19:17.75,0:19:19.29,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:19.34,0:19:21.96,Default,,0,0,0,,{\b1}Hello?\NWe need the police.{\b0}
+Dialogue: 1,0:19:23.21,0:19:25.17,Default,,0,0,0,,{\b1}You're dead!{\b0}
+Dialogue: 1,0:19:29.43,0:19:31.93,Default,,0,0,0,,{\b1}-You can do it, E-Soul!\N-[electricity crackling]{\b0}
+Dialogue: 1,0:19:31.97,0:19:33.14,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:33.18,0:19:35.35,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:19:35.39,0:19:37.60,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:43.32,0:19:45.19,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:19:45.23,0:19:47.53,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:49.99,0:19:51.41,Default,,0,0,0,,{\b1}[OLD E-SOUL]\NA hero...{\b0}
+Dialogue: 1,0:19:51.45,0:19:55.24,Default,,0,0,0,,{\b1}is the electricity\Nthat powers the people.{\b0}
+Dialogue: 1,0:19:55.29,0:19:56.91,Default,,0,0,0,,{\b1}You will never succeed!{\b0}
+Dialogue: 1,0:19:56.96,0:19:58.54,Default,,0,0,0,,{\b1}You can't get past me!{\b0}
+Dialogue: 1,0:19:59.13,0:20:00.88,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:20:00.92,0:20:03.00,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:20:03.50,0:20:04.67,Default,,0,0,0,,{\b1}[Da Hu growls]{\b0}
+Dialogue: 1,0:20:04.71,0:20:07.34,Default,,0,0,0,,{\b1}[OLD E-SOUL]\NTheir spark of hope.{\b0}
+Dialogue: 1,0:20:07.38,0:20:09.64,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:20:09.68,0:20:11.64,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:20:11.68,0:20:13.72,Default,,0,0,0,,{\b1}[choking]{\b0}
+Dialogue: 1,0:20:13.76,0:20:15.22,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:20:15.27,0:20:17.77,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:20:18.60,0:20:20.06,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:20:20.10,0:20:22.52,Default,,0,0,0,,{\b1}[Yang Cheng growls]{\b0}
+Dialogue: 1,0:20:22.86,0:20:24.61,Default,,0,0,0,,{\b1}[both grunt]{\b0}
+Dialogue: 1,0:20:25.69,0:20:27.61,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:20:28.24,0:20:30.36,Default,,0,0,0,,{\b1}[both groan]{\b0}
+Dialogue: 1,0:20:30.41,0:20:32.03,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:20:32.08,0:20:34.24,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:20:34.28,0:20:35.58,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:20:35.62,0:20:37.87,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:20:39.62,0:20:41.71,Default,,0,0,0,,{\b1}[crying]{\b0}
+Dialogue: 1,0:20:41.75,0:20:43.21,Default,,0,0,0,,{\b1}You did it.{\b0}
+Dialogue: 1,0:20:43.25,0:20:45.84,Default,,0,0,0,,{\b1}That was the best performance\NI've ever seen!{\b0}
+Dialogue: 1,0:20:45.88,0:20:47.80,Default,,0,0,0,,{\b1}[siren wailing]{\b0}
+Dialogue: 1,0:20:47.84,0:20:50.59,Default,,0,0,0,,{\b1}[crying[{\b0}
+Dialogue: 1,0:20:51.76,0:20:53.72,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:21:00.81,0:21:02.40,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:21:02.81,0:21:04.07,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:21:04.11,0:21:06.07,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:21:08.11,0:21:09.90,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:21:12.53,0:21:13.78,Default,,0,0,0,,{\b1}Are you okay?{\b0}
+Dialogue: 1,0:21:13.82,0:21:16.41,Default,,0,0,0,,{\b1}Yeah, don't worry,\NE-Soul helped me.{\b0}
+Dialogue: 1,0:21:17.20,0:21:19.54,Default,,0,0,0,,{\b1}You're hurt,\Nlet's get you some help.{\b0}
+Dialogue: 1,0:21:19.58,0:21:21.37,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:21:22.25,0:21:24.84,Default,,0,0,0,,{\b1}Thank you.\NYou saved his life.{\b0}
+Dialogue: 1,0:21:24.88,0:21:26.13,Default,,0,0,0,,{\b1}Hold on!{\b0}
+Dialogue: 1,0:21:26.17,0:21:27.75,Default,,0,0,0,,{\b1}I still don't know\Nwhat to call you.{\b0}
+Dialogue: 1,0:21:27.80,0:21:29.84,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:21:31.84,0:21:33.84,Default,,0,0,0,,{\b1}[deep breath]{\b0}
+Dialogue: 1,0:21:33.89,0:21:36.22,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:21:37.64,0:21:38.72,Default,,0,0,0,,{\b1}Xia Qing.{\b0}
+Dialogue: 1,0:21:38.77,0:21:40.60,Default,,0,0,0,,{\b1}-[SHANG CHAO] Xia Qing?\N-[gasps]{\b0}
+Dialogue: 1,0:21:40.64,0:21:42.77,Default,,0,0,0,,{\b1}Xia Qing!{\b0}
+Dialogue: 1,0:21:42.81,0:21:43.94,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:21:43.98,0:21:45.56,Default,,0,0,0,,{\b1}Didn't expect to see you here.{\b0}
+Dialogue: 1,0:21:45.61,0:21:47.44,Default,,0,0,0,,{\b1}[SHANG CHAO] We keep\Nrunning into each other.{\b0}
+Dialogue: 1,0:21:47.48,0:21:48.53,Default,,0,0,0,,{\b1}How funny.{\b0}
+Dialogue: 1,0:21:48.57,0:21:50.61,Default,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:21:50.65,0:21:52.70,Default,,0,0,0,,{\b1}-E-Soul.\N-Hold up.{\b0}
+Dialogue: 1,0:21:52.74,0:21:54.36,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:21:54.41,0:21:56.12,Default,,0,0,0,,{\b1}I came here to see you...{\b0}
+Dialogue: 1,0:21:57.20,0:21:58.49,Default,,0,0,0,,{\b1}Yang Cheng.{\b0}
+Dialogue: 1,0:21:58.54,0:22:00.33,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:22:00.37,0:22:02.25,Default,,0,0,0,,{\b1}Hm?{\b0}
+Dialogue: 1,0:22:02.66,0:22:04.13,Default,,0,0,0,,{\b1}Huh?{\b0}
+
+ 

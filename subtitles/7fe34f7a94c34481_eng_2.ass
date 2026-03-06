@@ -1,0 +1,369 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:10.68,0:00:12.35,Flashback,Criminal B,0,0,0,,What do we do with this kid?
+Dialogue: 0,0:00:12.35,0:00:13.69,Flashback,Criminal A,0,0,0,,Take him and sell him.
+Dialogue: 0,0:00:16.72,0:00:17.72,Flashback,Criminal A,0,0,0,,Get up!
+Dialogue: 0,0:00:20.38,0:00:21.03,Flashback,Criminal A,0,0,0,,Who's there?
+Dialogue: 0,0:00:38.58,0:00:41.24,Flashback,Young Yang Cheng,0,0,0,,Daddy... Mommy...
+Dialogue: 0,0:00:46.25,0:00:47.34,Flashback,Old E-Soul,0,0,0,,Child.
+Dialogue: 0,0:00:50.42,0:00:51.62,Flashback,Old E-Soul,0,0,0,,What is your name?
+Dialogue: 0,0:00:53.63,0:00:56.11,Flashback,Young Yang Cheng,0,0,0,,Yang... Cheng...
+Dialogue: 0,0:01:11.77,0:01:14.27,Italics,OBTV,0,0,0,,In the 34 years of his hero career,
+Dialogue: 0,0:01:14.27,0:01:17.77,Italics,OBTV,0,0,0,,the great, mysterious E-Soul has \Nnot shown his face even once...
+Dialogue: 0,0:01:17.77,0:01:19.12,Italics,Rock,0,0,0,,You trying to scare me, Yang Cheng?
+Dialogue: 0,0:01:19.12,0:01:21.03,Main,Yang Cheng,0,0,0,,Uncle Rock! I'm busy, for real!
+Dialogue: 0,0:01:21.03,0:01:23.37,Italics,Rock,0,0,0,,It's not that class rep \Nof yours again, is it?
+Dialogue: 0,0:01:23.37,0:01:26.65,Main,Yang Cheng,0,0,0,,Yup! It's... It's Xia Qing!
+Dialogue: 0,0:01:26.65,0:01:29.66,Italics,Rock,0,0,0,,Kid, you've had a crush on her \Nfor years and haven't done anything.
+Dialogue: 0,0:01:29.66,0:01:31.53,Italics,Rock,0,0,0,,Now you decide to make a move? \NWhat's your deal?
+Dialogue: 0,0:01:31.53,0:01:32.59,Main,Yang Cheng,0,0,0,,Do you know Lucky Cyan?
+Dialogue: 0,0:01:32.59,0:01:33.25,Italics,Rock,0,0,0,,What? What Cyan?
+Dialogue: 0,0:01:33.25,0:01:35.17,Main,Yang Cheng,0,0,0,,She's her favorite singer—Lucky Cyan!
+Dialogue: 0,0:01:35.17,0:01:35.74,Italics,Rock,0,0,0,,What?
+Dialogue: 0,0:01:35.74,0:01:37.78,Main,Yang Cheng,0,0,0,,I had to save up a long time \Nfor these tickets.
+Dialogue: 0,0:01:39.24,0:01:41.63,Main,Yang Cheng,0,0,0,,I finally get to see her alone,\Nso I'm giving them to her myself!
+Dialogue: 0,0:01:41.63,0:01:43.39,Italics,Rock,0,0,0,,But that performance opportunity—
+Dialogue: 0,0:01:43.39,0:01:45.68,Main,Yang Cheng,0,0,0,,Give it to someone else! Talk to you later!
+Dialogue: 0,0:01:45.68,0:01:46.40,Italics,Rock,0,0,0,,Huh?
+Dialogue: 0,0:01:47.93,0:01:49.93,Main,Xia Qing,0,0,0,,That should be it for our class.
+Dialogue: 0,0:01:50.71,0:01:54.31,Main,Xia Qing,0,0,0,,Yang Cheng, thanks for helping \Nme sort out these forms today.
+Dialogue: 0,0:01:54.64,0:01:57.80,Main,Xia Qing,0,0,0,,Please remember to deliver \Nthese to Mr. Qian later...
+Dialogue: 0,0:01:57.80,0:01:58.94,Main,Yang Cheng,0,0,0,,Xia... Xia...
+Dialogue: 0,0:01:58.94,0:02:00.23,Main,Xia Qing,0,0,0,,Yang Cheng...
+Dialogue: 0,0:02:00.23,0:02:03.40,Main,Xia Qing,0,0,0,,Why is your career goal form blank?
+Dialogue: 0,0:02:04.47,0:02:06.68,Main,Yang Cheng,0,0,0,,Ah, n-no, it's—
+Dialogue: 0,0:02:06.68,0:02:10.18,Main,Yang Cheng,0,0,0,,I've already found a job. \NI just haven't had time to fill it out.
+Dialogue: 0,0:02:10.18,0:02:12.05,Main,Xia Qing,0,0,0,,Oh? What kind of job?
+Dialogue: 0,0:02:12.05,0:02:14.69,Main,Yang Cheng,0,0,0,,Xia Qing, what I want to say is...
+Dialogue: 0,0:02:14.69,0:02:17.95,Main,Yang Cheng,0,0,0,,We've been classmates for so long.
+Dialogue: 0,0:02:17.95,0:02:20.69,Main,Yang Cheng,0,0,0,,Now that we're about to graduate, \Nwould you like to...
+Dialogue: 0,0:02:20.69,0:02:22.65,Main,Xia Qing,0,0,0,,Yang Cheng, are you \Ngoing through some hardships?
+Dialogue: 0,0:02:22.65,0:02:26.89,Main,Yang Cheng,0,0,0,,No, no, no. I just wanted to ask you...
+Dialogue: 0,0:02:26.89,0:02:29.45,Main,Yang Cheng,0,0,0,,W-W-Would you like to—
+Dialogue: 0,0:02:30.80,0:02:32.81,Main,Shang Chao,0,0,0,,Hello, Xia Qing. Sorry I'm late.
+Dialogue: 0,0:02:32.81,0:02:34.74,Main,Xia Qing,0,0,0,,Just missing yours, Shang Chao.
+Dialogue: 0,0:02:34.74,0:02:36.06,Main,Shang Chao,0,0,0,,All filled out, Class Rep!
+Dialogue: 0,0:02:36.32,0:02:38.73,Main,Xia Qing,0,0,0,,Hm? I thought you were \Nstarting your own business.
+Dialogue: 0,0:02:38.73,0:02:40.41,Main,Xia Qing,0,0,0,,What's with all these companies?
+Dialogue: 0,0:02:40.41,0:02:42.36,Main,Shang Chao,0,0,0,,Those are all places where \NI've done internships.
+Dialogue: 0,0:02:42.36,0:02:45.57,Main,Shang Chao,0,0,0,,Shouldn't I learn more if I want \Nto start a successful hero business?
+Dialogue: 0,0:02:45.57,0:02:46.66,Main,Xia Qing,0,0,0,,Excellent.
+Dialogue: 0,0:02:46.66,0:02:48.78,Main,Xia Qing,0,0,0,,But aren't you being too hard on yourself?
+Dialogue: 0,0:02:46.66,0:02:48.78,Sign_Basic,Text message,0,0,0,,{\fax.15\frx22\fry356\frz19.16\c&HAAB1A0&\bord2\shad0\fs14\3c&HF2F2D9&\pos(292.666,134.666)}Rock
+Dialogue: 0,0:02:47.24,0:02:48.78,Sign_Basic,Text message,0,0,0,,{\fs12\c&HF2F0DB&\3c&HCF8564&\shad0\fax.15\frz18.55\fs10\pos(336,171.333)}Uncle Rock, will I make it\Nin time if I come right now?
+Dialogue: 0,0:02:49.11,0:02:52.13,Main,Xia Qing,0,0,0,,Oh, right. Yang Cheng, what did \Nyou want to ask me just now?
+Dialogue: 0,0:02:52.13,0:02:54.54,Main,Yang Cheng,0,0,0,,I've just remembered, I need \Nto work an extra shift today.
+Dialogue: 0,0:02:54.54,0:02:56.41,Main,Shang Chao,0,0,0,,Yang Cheng, have you already found a job?
+Dialogue: 0,0:02:56.41,0:02:58.69,Main,Xia Qing,0,0,0,,What kind of job? \NThey need you to come in on weekends?
+Dialogue: 0,0:02:58.69,0:03:01.11,Main,Yang Cheng,0,0,0,,Uh... Extra work, extra pay!
+Dialogue: 0,0:03:01.43,0:03:03.76,Main,Rock,0,0,0,,No money! Didn't I already tell you that?
+Dialogue: 0,0:03:03.76,0:03:07.59,Main,Rock,0,0,0,,MG will send people to \Nthe performance tonight.
+Dialogue: 0,0:03:07.59,0:03:09.26,Main,Rock,0,0,0,,If they take an interest in you,
+Dialogue: 0,0:03:09.26,0:03:13.22,Main,Rock,0,0,0,,you might even get a chance to perform \Nalongside E-Soul for his 34th Anniversary Event!
+Dialogue: 0,0:03:13.22,0:03:16.60,Main,Rock,0,0,0,,It'll be a good opportunity. \NDon't get stuck on the money.
+Dialogue: 0,0:03:16.60,0:03:21.32,Main,Rock,0,0,0,,I know you've always \Nwanted to meet E-Soul again.
+Dialogue: 0,0:03:21.32,0:03:24.88,Main,Rock,0,0,0,,So, do what you can,
+Dialogue: 0,0:03:24.88,0:03:26.32,Main,Rock,0,0,0,,and give it your best shot!
+Dialogue: 0,0:03:26.32,0:03:30.01,Main,Speakers,0,0,0,,Good evening, children! \NLet us welcome our hero—
+Dialogue: 0,0:03:30.01,0:03:31.36,Main,Speakers,0,0,0,,E-Soul!
+Dialogue: 0,0:03:31.72,0:03:34.12,Main,Yang Cheng (acting as E-Soul),0,0,0,,Where the lightning strikes, \Nall obstacles begone!
+Dialogue: 0,0:03:34.12,0:03:36.80,Main,Magic Shadow Actor,0,0,0,,Muahahaha! I am Magic Shadow!
+Dialogue: 0,0:03:36.80,0:03:39.50,Main,Yang Cheng,0,0,0,,Magic Shadow! I will not let you proceed!
+Dialogue: 0,0:03:39.50,0:03:41.82,Main,Magic Shadow Actor,0,0,0,,Then I will make you all disappear!
+Dialogue: 0,0:03:41.82,0:03:43.86,Main,Yang Cheng,0,0,0,,Magic Shadow! Stop right there!
+Dialogue: 0,0:03:43.86,0:03:45.45,Main,Yang Cheng,0,0,0,,Lightning Slash!
+Dialogue: 0,0:03:48.68,0:03:51.06,Main,Rock,0,0,0,,Good! Good!
+Dialogue: 0,0:03:51.06,0:03:53.18,Main,Rock,0,0,0,,Do you kids think this performance was good?
+Dialogue: 0,0:03:53.18,0:03:54.38,Main,Kids,0,0,0,,Yeah!
+Dialogue: 0,0:03:54.38,0:03:55.36,Main,Pomelo,0,0,0,,No.
+Dialogue: 0,0:03:57.39,0:04:00.05,Main,Pomelo,0,0,0,,Last week, E-Soul fought Rat King, \Nand you fought Rat King.
+Dialogue: 0,0:04:00.05,0:04:02.04,Main,Pomelo,0,0,0,,This week, E-Soul chased down Magic Shadow, \Nand you fought Magic Shadow.
+Dialogue: 0,0:04:02.04,0:04:03.77,Main,Pomelo,0,0,0,,Is this a performance \Nor a news report?
+Dialogue: 0,0:04:03.77,0:04:06.17,Main,Pomelo,0,0,0,,It would be one thing if you\N were up-to-date with current affairs,
+Dialogue: 0,0:04:06.17,0:04:08.02,Main,Pomelo,0,0,0,,but you're wearing a costume \Nfrom five years ago,
+Dialogue: 0,0:04:08.02,0:04:09.56,Main,Pomelo,0,0,0,,using backgrounds from ten years ago,
+Dialogue: 0,0:04:09.56,0:04:11.69,Main,Pomelo,0,0,0,,acting out stories from twenty years ago.
+Dialogue: 0,0:04:11.69,0:04:13.17,Main,Pomelo,0,0,0,,That's just sloppy.
+Dialogue: 0,0:04:13.17,0:04:16.16,Main,Pomelo,0,0,0,,We don't want to see this kind of \Nlow-effort performance! Refund me!
+Dialogue: 0,0:04:16.16,0:04:18.57,Main,Kids,0,0,0,,Yeah! Refund! Refund!
+Dialogue: 0,0:04:27.25,0:04:28.79,Main,Yang Cheng,0,0,0,,It's you.
+Dialogue: 0,0:04:28.79,0:04:29.51,Main,Yang Cheng,0,0,0,,What are you doing?
+Dialogue: 0,0:04:30.78,0:04:33.22,Main,Pomelo,0,0,0,,Taking a photo. Doesn't the sign say, \N"E-Soul Interactive Event"?
+Dialogue: 0,0:04:35.52,0:04:37.27,Main,Yang Cheng,0,0,0,,I thought you didn't like my performance.
+Dialogue: 0,0:04:37.27,0:04:39.53,Main,Pomelo,0,0,0,,You're not old and you're not new.
+Dialogue: 0,0:04:39.53,0:04:41.65,Main,Pomelo,0,0,0,,Here. Look at these actors online.
+Dialogue: 0,0:04:42.06,0:04:44.50,Main,Pomelo,0,0,0,,They glow and have special effects.
+Dialogue: 0,0:04:44.50,0:04:46.65,Main,Pomelo,0,0,0,,Why are you trying to be \Nlike them in that raggedy costume?
+Dialogue: 0,0:04:47.15,0:04:49.51,Main,Pomelo,0,0,0,,It'd be better if you stuck \Nto your classic act...
+Dialogue: 0,0:04:49.51,0:04:50.31,Main,Xia Qing,0,0,0,,Little Pomelo!
+Dialogue: 0,0:04:50.31,0:04:53.46,Main,Pomelo,0,0,0,,Oh, my sister's here. Talk to you next time.
+Dialogue: 0,0:04:54.34,0:04:55.81,Main,Xia Qing,0,0,0,,Did you have fun today?
+Dialogue: 0,0:04:55.81,0:04:56.91,Main,Pomelo,0,0,0,,It was all right.
+Dialogue: 0,0:04:56.91,0:04:58.94,Main,Xia Qing,0,0,0,,That person chatting with \Nyou, is that E-Soul?
+Dialogue: 0,0:04:58.94,0:04:59.51,Main,Pomelo,0,0,0,,Mhmm.
+Dialogue: 0,0:04:59.51,0:05:00.81,Italics,Yang Cheng,0,0,0,,Xia-Xia Qing!
+Dialogue: 0,0:05:00.81,0:05:03.92,Main,Xia Qing,0,0,0,,Hi! You must be the E-Soul actor.
+Dialogue: 0,0:05:03.92,0:05:06.04,Main,Xia Qing,0,0,0,,Hello, I'm Little Pomelo's sister.
+Dialogue: 0,0:05:06.04,0:05:08.33,Main,Xia Qing,0,0,0,,He always tells us that he \Nloves your performance.
+Dialogue: 0,0:05:08.33,0:05:09.71,Main,Pomelo,0,0,0,,I didn't say that.
+Dialogue: 0,0:05:09.71,0:05:12.65,Main,Xia Qing,0,0,0,,That's right, I have a favor to ask of you.
+Dialogue: 0,0:05:12.65,0:05:15.47,Main,Xia Qing,0,0,0,,Are you free tomorrow? Could we...
+Dialogue: 0,0:05:16.11,0:05:17.56,Main,Xia Qing,0,0,0,,meet alone tomorrow?
+Dialogue: 0,0:05:19.27,0:05:22.64,Sign_Basic,Text,0,0,0,,{\frz15.52\fs18\c&H7E7259&\bord0\shad0\pos(287.999,106.667)}SUMMER_Xia Qing
+Dialogue: 0,0:05:19.27,0:05:22.64,Sign_Basic,Text,0,0,0,,{\an1\fs10\c&H52482E&\3c&HF9F0C9&\shad0\frz16.32\pos(188,164)}Hello.
+Dialogue: 0,0:05:19.27,0:05:22.64,Sign_Basic,Text,0,0,0,,{\an1\fs10\c&HDCC4A6&\3c&HCC4739&\shad0\frz16.32\pos(368,163.334)}Yes, hello.
+Dialogue: 0,0:05:19.27,0:05:22.64,Sign_Basic,Text,0,0,0,,{\an1\fs10\c&H52482E&\3c&HC6BB9E&\shad0\frz16.32\pos(236.667,281.333)}It's a pleasure to meet you. I'm Xia Qing. Can we meet\Ntomorrow morning at 10, in front of the bubble tea shop?
+Dialogue: 0,0:05:19.77,0:05:22.64,Main,Rock,0,0,0,,She's trying to meet with you alone!
+Dialogue: 0,0:05:22.64,0:05:24.06,Main,Rock,0,0,0,,Looks like you're making progress.
+Dialogue: 0,0:05:24.06,0:05:25.62,Main,Yang Cheng,0,0,0,,No...
+Dialogue: 0,0:05:25.62,0:05:29.90,Main,Yang Cheng,0,0,0,,I was wearing the mask. \NIt's not really me she invited...
+Dialogue: 0,0:05:31.64,0:05:33.16,Main,Rock,0,0,0,,Then why not tell her the truth?
+Dialogue: 0,0:05:33.66,0:05:34.53,Main,Yang Cheng,0,0,0,,I...
+Dialogue: 0,0:05:34.53,0:05:35.94,Main,Rock,0,0,0,,You just lack confidence.
+Dialogue: 0,0:05:35.94,0:05:38.25,Main,Rock,0,0,0,,You're ashamed of being an actor \Nat a children's theater show.
+Dialogue: 0,0:05:38.25,0:05:41.27,Main,Rock,0,0,0,,You should be courageous and \Nlet her see the real you.
+Dialogue: 0,0:05:41.27,0:05:43.82,Main,Rock,0,0,0,,Invite her here tomorrow and confess to her.
+Dialogue: 0,0:05:43.82,0:05:45.96,Main,Rock,0,0,0,,See that spot over there?
+Dialogue: 0,0:05:45.96,0:05:49.30,Main,Rock,0,0,0,,Every couple who confesses in that \Nspot ends up being together.
+Dialogue: 0,0:05:49.30,0:05:52.11,Main,Rock,0,0,0,,People believe that spot \Nhas some romance magic.
+Dialogue: 0,0:05:52.11,0:05:54.12,Main,Rock,0,0,0,,It's given me a lot of business!
+Dialogue: 0,0:05:54.12,0:05:59.53,Main,Rock,0,0,0,,In this world, as long as people are \Nwilling to believe, anything can happen.
+Dialogue: 0,0:05:59.53,0:06:03.10,Main,Da Hu,0,0,0,,Hey! I've delivered all the orders. \NWhat's with this month's pay?
+Dialogue: 0,0:06:03.10,0:06:06.93,Main,Rock,0,0,0,,I've gotten dozens of complaints! \NYou still have the gall to ask me for pay?
+Dialogue: 0,0:06:06.93,0:06:08.71,Main,Rock,0,0,0,,You two don't need to come anymore!
+Dialogue: 0,0:06:08.71,0:06:10.52,Main,Da Hu,0,0,0,,Without us you got no one to deliver.
+Dialogue: 0,0:06:11.22,0:06:13.95,Main,Rock,0,0,0,,Oh yeah? I got a guy right here.
+Dialogue: 0,0:06:18.04,0:06:18.80,Main,Er Hu,0,0,0,,Hold this!
+Dialogue: 0,0:06:21.48,0:06:25.05,Main,Da Hu,0,0,0,,You think you're a real hero \Nwith this stupid costume?
+Dialogue: 0,0:06:38.36,0:06:40.18,Main,Yang Cheng,0,0,0,,Enjoy your meal.
+Dialogue: 0,0:07:02.03,0:07:03.83,Italics,Yang Cheng,0,0,0,,Ever since the day my parents left me,
+Dialogue: 0,0:07:04.41,0:07:06.63,Italics,Yang Cheng,0,0,0,,I haven't received a single point in Trust Value.
+Dialogue: 0,0:07:07.62,0:07:12.30,Italics,Yang Cheng,0,0,0,,In this world, nothing makes your life \Nharder than having low Trust Value.
+Dialogue: 0,0:07:12.94,0:07:16.39,Italics,Yang Cheng,0,0,0,,Forget about becoming a hero like E-Soul.
+Dialogue: 0,0:07:17.81,0:07:22.93,Italics,Yang Cheng,0,0,0,,But no matter what, I still hope that, \None day, I'll be able to meet you.
+Dialogue: 0,0:07:26.39,0:07:28.77,Sign_Basic,Text (outgoing),0,0,0,,{\fs8\an1\c&H000000&\3c&HC0DCE0&\shad0\frz342.7\pos(278,101.333)}It's a pleasure to meet you. I'm Xia Qing. Can we meet\Ntomorrow morning at 10, in front of the bubble tea shop?
+Dialogue: 0,0:07:26.39,0:07:28.77,Sign_Basic,Text (outgoing),0,0,0,,{\fs8\c&HC2D8DB&\3c&HB5444E&\shad0\frz342.7\an1\pos(276.667,166.667)}I'm in the bubble tea shop at the table\Non the right, in front of the window.
+Dialogue: 0,0:07:27.40,0:07:28.77,Sign_Basic,Text (incoming),0,0,0,,{\fs8\an1\c&H000000&\3c&HC0DCE0&\shad0\frz342.7\pos(253.334,209.334)}Okay, I'm at the door
+Dialogue: 0,0:07:30.23,0:07:31.13,Main,Xia Qing,0,0,0,,Hello!
+Dialogue: 0,0:07:32.97,0:07:35.90,Main,Xia Qing,0,0,0,,Is this... for me? Thank you!
+Dialogue: 0,0:07:36.44,0:07:38.85,Main,Xia Qing,0,0,0,,Thank you for taking the \Ntime to meet me.
+Dialogue: 0,0:07:38.85,0:07:41.92,Main,Xia Qing,0,0,0,,Little Pomelo mentions you a lot. \NHe really likes you.
+Dialogue: 0,0:07:41.92,0:07:43.77,Main,Xia Qing,0,0,0,,So today, I wanted to ask you...
+Dialogue: 0,0:07:43.77,0:07:45.31,Main,Xia Qing,0,0,0,,to please help him out.
+Dialogue: 0,0:07:47.82,0:07:49.92,Main,Xia Qing,0,0,0,,He's actually really lonely.
+Dialogue: 0,0:07:49.92,0:07:53.05,Main,Xia Qing,0,0,0,,He stays at home all day and \Ndoesn't really have any friends.
+Dialogue: 0,0:07:53.05,0:07:56.65,Main,Xia Qing,0,0,0,,But that day, I saw that he was \Nchatting happily with you, so...
+Dialogue: 0,0:07:56.65,0:07:59.36,Main,Xia Qing,0,0,0,,Don't worry! I will pay you extra.
+Dialogue: 0,0:07:59.36,0:08:00.61,Main,Xia Qing,0,0,0,,Would that be okay?
+Dialogue: 0,0:08:00.61,0:08:02.65,Main,Xia Qing,0,0,0,,That's great! Thank you!
+Dialogue: 0,0:08:08.89,0:08:09.77,Main,Yang Cheng,0,0,0,,Um...
+Dialogue: 0,0:08:09.77,0:08:11.87,Main,Yang Cheng,0,0,0,,So today, I was hoping we could...
+Dialogue: 0,0:08:11.87,0:08:12.73,Main,Yang Cheng,0,0,0,,have a good chat.
+Dialogue: 0,0:08:13.32,0:08:14.86,Main,Pomelo,0,0,0,,Must be a mission from my sister.
+Dialogue: 0,0:08:14.86,0:08:16.86,Main,Pomelo,0,0,0,,Tell her to stop worrying about me. \NThere's not much to talk about.
+Dialogue: 0,0:08:18.00,0:08:20.95,Main,Yang Cheng,0,0,0,,It's just for one hour. Let's cooperate.
+Dialogue: 0,0:08:20.95,0:08:22.38,Main,Yang Cheng,0,0,0,,I still have to go to training later...
+Dialogue: 0,0:08:22.38,0:08:24.22,Main,Pomelo,0,0,0,,Hm? Training for what?
+Dialogue: 0,0:08:24.87,0:08:25.92,Main,Yang Cheng,0,0,0,,The E-Soul Anniversary—
+Dialogue: 0,0:08:25.92,0:08:27.53,Main,Pomelo,0,0,0,,You're going to the \NE-Soul Anniversary Event?!
+Dialogue: 0,0:08:27.53,0:08:30.61,Main,Yang Cheng,0,0,0,,You messed it up last time. \NThis time, you've gotta help me.
+Dialogue: 0,0:08:31.02,0:08:33.09,Main,Pomelo,0,0,0,,Now this is something we can talk about.
+Dialogue: 0,0:08:35.74,0:08:38.30,Main,Yang Cheng,0,0,0,,Didn't you say that the \Nother actors could glow?
+Dialogue: 0,0:08:39.17,0:08:40.51,Main,Yang Cheng,0,0,0,,Now I can, too!
+Dialogue: 0,0:08:40.51,0:08:43.83,Main,Yang Cheng,0,0,0,,Look! The pauldrons, the mask... \NThey can all glow!
+Dialogue: 0,0:08:43.83,0:08:45.53,Main,Yang Cheng,0,0,0,,And then—
+Dialogue: 0,0:08:44.46,0:08:47.16,Main,Pomelo,0,0,0,,I... still think it was better before.
+Dialogue: 0,0:08:47.16,0:08:47.78,Main,Yang Cheng,0,0,0,,Eh?
+Dialogue: 0,0:08:48.31,0:08:49.39,Main,Yang Cheng,0,0,0,,Are you toying with me?
+Dialogue: 0,0:08:49.88,0:08:51.16,Main,Pomelo,0,0,0,,What I mean is...
+Dialogue: 0,0:08:51.16,0:08:53.32,Main,Pomelo,0,0,0,,These are all fake.
+Dialogue: 0,0:08:55.15,0:08:57.05,Main,Yang Cheng,0,0,0,,Isn't it an actor's job to \Nimitate as best as we can?
+Dialogue: 0,0:08:57.05,0:08:59.32,Main,Pomelo,0,0,0,,But I don't think you were \Ntrying to imitate before!
+Dialogue: 0,0:08:59.32,0:09:00.79,Main,Yang Cheng,0,0,0,,What are you talking about?
+Dialogue: 0,0:09:00.79,0:09:01.95,Main,Yang Cheng,0,0,0,,I don't have powers like E-Soul.
+Dialogue: 0,0:09:01.95,0:09:03.32,Main,Pomelo,0,0,0,,But it felt like you were just like him!
+Dialogue: 0,0:09:03.77,0:09:05.70,Main,Yang Cheng,0,0,0,,Then tell me in detail \Nwhat you found similar.
+Dialogue: 0,0:09:05.70,0:09:07.17,Main,Yang Cheng,0,0,0,,I'll take notes and practice more.
+Dialogue: 0,0:09:07.17,0:09:10.07,Main,Pomelo,0,0,0,,I don't know either. \NYou just gave his vibes.
+Dialogue: 0,0:09:10.65,0:09:12.20,Main,Yang Cheng,0,0,0,,How is "vibes" supposed to help me?
+Dialogue: 0,0:09:12.20,0:09:13.74,Main,Pomelo,0,0,0,,I'm usually right about vibes!
+Dialogue: 0,0:09:13.74,0:09:16.42,Main,Pomelo,0,0,0,,For example... I get the vibe \Nthat you like my sister.
+Dialogue: 0,0:09:17.43,0:09:19.49,Main,Yang Cheng,0,0,0,,Hey! What are you saying?
+Dialogue: 0,0:09:19.49,0:09:23.05,Main,Pomelo,0,0,0,,If not, then why did you hide behind \Nyour mask the moment you saw her?
+Dialogue: 0,0:09:23.05,0:09:26.29,Main,Yang Cheng,0,0,0,,You...! You'd better keep that a secret.
+Dialogue: 0,0:09:26.94,0:09:29.73,Main,Pomelo,0,0,0,,Then... take me to see E-Soul!
+Dialogue: 0,0:09:31.93,0:09:32.98,Main,Yang Cheng,0,0,0,,Fine!
+Dialogue: 0,0:09:32.98,0:09:34.43,Main,Pomelo,0,0,0,,And buy me bubble tea!
+Dialogue: 0,0:09:35.22,0:09:36.18,Main,Yang Cheng,0,0,0,,Let's go.
+Dialogue: 0,0:09:39.01,0:09:42.86,Main,Yang Cheng,0,0,0,,This is MG Amusement Park's \Nfifth generation E-Soul costume...
+Dialogue: 0,0:09:42.86,0:09:44.61,Main,Yang Cheng,0,0,0,,The arm has a gadget \Nthat generates electricity.
+Dialogue: 0,0:09:46.61,0:09:48.07,Main,Xia Qing,0,0,0,,This is the lab for our major.
+Dialogue: 0,0:09:48.44,0:09:51.18,Main,Xia Qing,0,0,0,,We fourth-year students do \Nall of our research here.
+Dialogue: 0,0:09:51.18,0:09:53.10,Main,Xia Qing,0,0,0,,Next up, we have our lecture rooms...
+Dialogue: 0,0:09:55.49,0:09:57.75,Main,Pomelo,0,0,0,,I still don't think it matters \Nwhat costume you wear.
+Dialogue: 0,0:09:57.75,0:09:59.39,Main,Yang Cheng,0,0,0,,I know, I know.
+Dialogue: 0,0:09:59.39,0:10:00.46,Main,Yang Cheng,0,0,0,,What's important
+Dialogue: 0,0:10:00.46,0:10:02.69,Main,Yang Cheng/Pomelo,0,0,0,,is the courage and justice in our hearts!
+Dialogue: 0,0:10:03.73,0:10:04.77,Main,Xia Qing,0,0,0,,See you tomorrow!
+Dialogue: 0,0:10:05.80,0:10:11.85,Sign_Basic,Text (incoming),0,0,0,,{\fs8\shad0\c&H978F49&\3c&HEFE7A0&\frz340.8\an7\pos(277.334,58)}I'll come with Pomelo to cheer\Nyou on tomorrow!
+Dialogue: 0,0:10:05.80,0:10:11.85,Sign_Basic,Text (incoming),0,0,0,,{\fs8\shad0\c&HF2DE92&\3c&HFC703F&\frz340.8\an7\pos(391.333,136.667)}Yup!
+Dialogue: 0,0:10:05.80,0:10:06.97,Main,Yang Cheng,0,0,0,,Okay!
+Dialogue: 0,0:10:06.97,0:10:11.25,Default,Yang Cheng,0,0,0,,I heard from Pomelo that you like Lucky Cyan.
+Dialogue: 0,0:10:11.85,0:10:16.31,Sign_Basic,Text (incoming),0,0,0,,{\fs10\shad0\c&HFFFFFF&\3c&HF9706D&\pos(348,122)\an7\b1}I heard from Pomelo that you like Lucky Cyan.
+Dialogue: 0,0:10:12.93,0:10:16.31,Sign_Basic,Text (incoming),0,0,0,,{\fad(50,0)\fs12\shad0\c&H989995&\3c&HFFFFFF&\pos(118,204.666)}Yeah
+Dialogue: 0,0:10:15.23,0:10:16.31,Sign_Basic,Text (outgoing),0,0,0,,{\fad(550,0)\fs12\an3\3c&HF4746C&\shad0\bord3\pos(543.333,267.334)}What a coincidence. Me, too!
+Dialogue: 0,0:10:17.38,0:10:19.11,Italics,Yang Cheng,0,0,0,,After I make it to the next round,
+Dialogue: 0,0:10:19.27,0:10:21.46,Italics,Yang Cheng,0,0,0,,I'm going to ask Xia Qing out \Nto see the concert together.
+Dialogue: 0,0:10:21.46,0:10:22.49,Italics,Yang Cheng,0,0,0,,And...
+Dialogue: 0,0:10:23.53,0:10:25.61,Italics,Yang Cheng,0,0,0,,I'll confess to her my true identity.
+Dialogue: 0,0:10:25.61,0:10:27.19,Italics,Screen,0,0,0,,Welcome to MG!
+Dialogue: 0,0:10:27.87,0:10:29.82,Italics,Screen,0,0,0,,Welcome to Mighty Glory!
+Dialogue: 0,0:10:29.82,0:10:31.44,Main,MG C-suite,0,0,0,,Thank you for waiting.
+Dialogue: 0,0:10:31.44,0:10:33.53,Main,MG C-suite,0,0,0,,I'm in charge of the competition this time.
+Dialogue: 0,0:10:33.53,0:10:34.84,Main,MG C-suite,0,0,0,,Behind me are our three judges.
+Dialogue: 0,0:10:34.84,0:10:41.00,Main,MG C-suite,0,0,0,,They are, respectively, \Nfamous journalist and critic, Mr. Lu Yang,
+Dialogue: 0,0:10:41.00,0:10:43.35,Main,MG C-suite,0,0,0,,three-time recipient of the\NHero Affair Commission Award
+Dialogue: 0,0:10:43.35,0:10:44.86,Main,MG C-suite,0,0,0,,for Public Welfare, Miss Marina,
+Dialogue: 0,0:10:44.86,0:10:47.89,Main,MG C-suite,0,0,0,,and young entrepreneur, Shang Chao!
+Dialogue: 0,0:10:48.38,0:10:50.31,Main,MG C-suite,0,0,0,,Please welcome our three \Njudges with applause!
+Dialogue: 0,0:10:53.03,0:10:55.39,Main,MG C-suite,0,0,0,,All right. Here begins \Nthe preliminary round.
+Dialogue: 0,0:10:55.39,0:10:58.94,Main,MG C-suite,0,0,0,,I hope everyone will perform \Nto the best of their ability.
+Dialogue: 0,0:10:58.94,0:11:00.73,Main,Host,0,0,0,,Next contestant, from the Golden Coast,
+Dialogue: 0,0:11:00.73,0:11:04.49,Main,Host,0,0,0,,is an actor with three years of experience \Nacting as E-Soul at a children's theater.
+Dialogue: 0,0:11:04.49,0:11:06.99,Main,Host,0,0,0,,Please welcome contestant \Number 4 to the stage!
+Dialogue: 0,0:11:09.27,0:11:11.57,Main,Host,0,0,0,,An excellent performance!
+Dialogue: 0,0:11:11.57,0:11:12.94,Main,Host,0,0,0,,According to our judges' votes,
+Dialogue: 0,0:11:12.94,0:11:17.02,Main,Host,0,0,0,,contestants 2, 4 and 14 are \Ntied for the number one spot!
+Dialogue: 0,0:11:17.02,0:11:19.75,Main,Host,0,0,0,,Please wait a moment and we will \Nannounce the judges' decision.
+Dialogue: 0,0:11:28.54,0:11:31.51,Main,MG CEO (Rock),0,0,0,,Let's not bother with the \Nguy with 0 Trust Value.
+Dialogue: 0,0:11:32.43,0:11:33.59,Main,Host,0,0,0,,The final decision is...
+Dialogue: 0,0:11:33.59,0:11:36.56,Main,Host,0,0,0,,contestants 2 and 14 both \Nmake it to the next round!
+Dialogue: 0,0:11:36.81,0:11:38.45,Main,Host,0,0,0,,Congratulations to both!
+Dialogue: 0,0:11:38.45,0:11:41.60,Main,Host,0,0,0,,Let us give them our most \Nenthusiastic applause!
+Dialogue: 0,0:11:58.33,0:12:00.44,Main,Shang Chao,0,0,0,,Xia Qing? What are you doing here?
+Dialogue: 0,0:12:00.92,0:12:02.90,Main,Xia Qing,0,0,0,,What a coincidence. You're here, too?
+Dialogue: 0,0:12:31.18,0:12:33.22,Main,Da Hu,0,0,0,,Damn! Not again!
+Dialogue: 0,0:12:36.90,0:12:38.96,Main,Da Hu,0,0,0,,We should've replaced this broken engine!
+Dialogue: 0,0:12:39.76,0:12:42.52,Main,Er Hu,0,0,0,,Brother, we've just lost our \Njob and we have a ton of debt.
+Dialogue: 0,0:12:42.52,0:12:43.94,Main,Er Hu,0,0,0,,Where would we get the money?
+Dialogue: 0,0:12:43.94,0:12:45.21,Main,Da Hu,0,0,0,,Screw it!
+Dialogue: 0,0:12:45.21,0:12:48.15,Main,Da Hu,0,0,0,,That damn bubble tea guy... \NI'm gonna make him pay sooner or later.
+Dialogue: 0,0:12:51.25,0:12:52.01,Main,Da Hu,0,0,0,,Hello?
+Dialogue: 0,0:12:52.01,0:12:55.20,Italics,Stranger with voice changer,0,0,0,,I have a big order. Do you want to take it?
+Dialogue: 0,0:12:55.20,0:12:56.12,Main,Da Hu,0,0,0,,How big are we talking?
+Dialogue: 0,0:12:56.12,0:13:00.44,Italics,Stranger,0,0,0,,Don't you worry. Enough money \Nfor the rest of your lives.
+Dialogue: 0,0:13:04.20,0:13:06.06,Main,Da Hu,0,0,0,,What's the delivery?
+Dialogue: 0,0:13:08.40,0:13:09.69,Italics,Stranger,0,0,0,,You're delivering a person.
+Dialogue: 0,0:13:19.65,0:13:21.28,Main,Xia Qing,0,0,0,,Oh, Yang Cheng.
+Dialogue: 0,0:13:21.88,0:13:22.91,Main,Yang Cheng,0,0,0,,What's up?
+Dialogue: 0,0:13:25.46,0:13:27.36,Main,Xia Qing,0,0,0,,Oh, that's right. Yang Cheng.
+Dialogue: 0,0:13:28.22,0:13:31.34,Main,Xia Qing,0,0,0,,Lucky Cyan has a concert \Ncoming up next month...
+Dialogue: 0,0:13:32.13,0:13:33.82,Main,Xia Qing,0,0,0,,Do you want to go together?
+Dialogue: 0,0:13:33.82,0:13:37.29,Main,Yang Cheng,0,0,0,,Lucky... Cyan?
+Dialogue: 0,0:13:37.89,0:13:40.63,Main,Xia Qing,0,0,0,,Yeah. She's getting really popular lately.
+Dialogue: 0,0:13:40.63,0:13:44.38,Main,Xia Qing,0,0,0,,Shang Chao told me a few days ago \Nthat his dad gave him a few tickets.
+Dialogue: 0,0:13:44.38,0:13:47.19,Main,Xia Qing,0,0,0,,I was wondering... \Ndo you want to go together?
+Dialogue: 0,0:13:48.35,0:13:51.74,Flashback,Shang Chao (flashback?),0,0,0,,Xia Qing, this is a VIP seat \NI prepared just for you!
+Dialogue: 0,0:13:51.74,0:13:52.70,Main,Xia Qing,0,0,0,,Yang Cheng?
+Dialogue: 0,0:13:53.01,0:13:55.40,Main,Xia Qing,0,0,0,,Yang Cheng? Do you want to go together?
+Dialogue: 0,0:13:56.75,0:14:01.15,Main,Yang Cheng,0,0,0,,I... I think I'll pass.
+Dialogue: 0,0:14:01.85,0:14:06.08,Main,Yang Cheng,0,0,0,,I... don't listen to Lucky Cyan.
+Dialogue: 0,0:14:23.06,0:14:24.19,Main,Pomelo,0,0,0,,What are you doing here?
+Dialogue: 0,0:14:25.04,0:14:26.40,Main,Pomelo,0,0,0,,I tried to find you for two days.
+Dialogue: 0,0:14:27.10,0:14:29.77,Main,Yang Cheng,0,0,0,,We don't have plans today. Go home.
+Dialogue: 0,0:14:30.39,0:14:32.53,Main,Pomelo,0,0,0,,Where did you go after the \Ncompetition that day?
+Dialogue: 0,0:14:33.22,0:14:35.47,Main,Yang Cheng,0,0,0,,I didn't make it to the next round.\NI was too ashamed to face you.
+Dialogue: 0,0:14:36.49,0:14:40.15,Main,Pomelo,0,0,0,,So for the Anniversary Event today, \Nyou aren't going to go take a look?
+Dialogue: 0,0:14:41.85,0:14:43.76,Main,Yang Cheng,0,0,0,,What's the point of going?
+Dialogue: 0,0:14:43.76,0:14:47.09,Main,Yang Cheng,0,0,0,,E-Soul would never notice \Nme among so many people.
+Dialogue: 0,0:14:47.09,0:14:51.61,Main,Yang Cheng,0,0,0,,Everything I've done was so \NI could face him proudly.
+Dialogue: 0,0:14:53.43,0:14:56.64,Main,Pomelo,0,0,0,,I thought you wanted to \Nbe a hero just like him.
+Dialogue: 0,0:14:56.87,0:14:59.30,Main,Yang Cheng,0,0,0,,Me? Impossible.
+Dialogue: 0,0:15:00.17,0:15:02.34,Main,Yang Cheng,0,0,0,,Hey, where are you going?
+Dialogue: 0,0:15:02.34,0:15:03.77,Main,Pomelo,0,0,0,,You broke your promise first.
+Dialogue: 0,0:15:03.77,0:15:05.98,Main,Pomelo,0,0,0,,So I don't have to keep \Nyour secret now, either.
+Dialogue: 0,0:15:05.98,0:15:08.86,Main,Yang Cheng,0,0,0,,Wait. Don't—
+Dialogue: 0,0:15:25.45,0:15:27.87,Main,Da Hu,0,0,0,,We got the person. \NWhere do you want us to take him?
+Dialogue: 0,0:15:27.87,0:15:28.82,Main,Da Hu,0,0,0,,Shut him up!
+Dialogue: 0,0:15:28.82,0:15:30.78,Main,Er Hu,0,0,0,,Bro, there's someone following us!
+Dialogue: 0,0:15:32.28,0:15:34.17,Main,Da Hu,0,0,0,,The stupid costume guy again.
+Dialogue: 0,0:15:51.20,0:15:52.00,Main,Yang Cheng,0,0,0,,Sorry!
+Dialogue: 0,0:15:55.14,0:15:56.90,Main,Da Hu,0,0,0,,Still trying to get in our way!
+Dialogue: 0,0:15:56.90,0:15:58.70,Main,Da Hu,0,0,0,,Again! This stupid car!
+Dialogue: 0,0:16:22.43,0:16:25.22,Main,Er Hu,0,0,0,,Go down this road. Then make a left, \Nand we'll be on the highway.
+Dialogue: 0,0:16:45.37,0:16:52.44,Main,Host,0,0,0,,Let us welcome our hero, \NMr. E-Soul, to make his speech!
+Dialogue: 0,0:17:14.41,0:17:16.31,Main,Old E-Soul,0,0,0,,Today, on this stage,
+Dialogue: 0,0:17:17.32,0:17:19.72,Main,Old E-Soul,0,0,0,,many E-Souls stand here together.
+Dialogue: 0,0:17:20.65,0:17:25.15,Main,Old E-Soul,0,0,0,,I feel gratitude for our shared \Nideals and common aspirations.
+Dialogue: 0,0:17:49.21,0:17:50.52,Main,Old E-Soul,0,0,0,,People have always asked me...
+Dialogue: 0,0:17:51.45,0:17:56.94,Main,Old E-Soul,0,0,0,,why I've never removed my mask \Nin my 34 years of being a hero.
+Dialogue: 0,0:17:57.62,0:18:00.47,Main,Da Hu,0,0,0,,You want to be a hero?
+Dialogue: 0,0:18:00.47,0:18:01.90,Flashback,Flashback voices,0,0,0,,Orphan!
+Dialogue: 0,0:18:01.90,0:18:03.11,Flashback,Flashback voices,0,0,0,,Give up!
+Dialogue: 0,0:18:03.11,0:18:06.59,Flashback,Flashback voices,0,0,0,,No Trust Value means no one believes in you!
+Dialogue: 0,0:18:06.59,0:18:10.07,Flashback,Flashback voices,0,0,0,,You want to be like E-Soul? Dream on!
+Dialogue: 0,0:18:10.07,0:18:12.57,Main,Old E-Soul (voice-over),0,0,0,,Is it because there's too much \Nhostility in this world?
+Dialogue: 0,0:18:14.77,0:18:17.35,Main,Old E-Soul (voice-over),0,0,0,,Or is it because people can't \Nface their true selves?
+Dialogue: 0,0:18:17.35,0:18:23.03,Flashback,Yang Cheng's mom,0,0,0,,Happy birthday, my baby! \NI hope you'll grow up to be brave like E-Soul!
+Dialogue: 0,0:18:23.03,0:18:24.15,Main,Old E-Soul,0,0,0,,Or is it...
+Dialogue: 0,0:18:25.17,0:18:27.45,Main,Old E-Soul,0,0,0,,because we're afraid of \Nlosing those we love?
+Dialogue: 0,0:18:29.19,0:18:33.10,Main,Old E-Soul,0,0,0,,Yes, I've had many chances \Nto remove my mask.
+Dialogue: 0,0:18:33.74,0:18:36.27,Main,Old E-Soul,0,0,0,,But this isn't just a mask.
+Dialogue: 0,0:18:37.19,0:18:39.93,Main,Old E-Soul,0,0,0,,This is the trust that \NI'm unwilling to betray,
+Dialogue: 0,0:18:39.93,0:18:42.25,Main,Old E-Soul,0,0,0,,along with all of the hope it carries.
+Dialogue: 0,0:18:44.40,0:18:46.48,Main,Old E-Soul,0,0,0,,It reminds me constantly...
+Dialogue: 0,0:18:48.58,0:18:49.97,Main,Da Hu,0,0,0,,End him.
+Dialogue: 0,0:18:52.93,0:18:54.28,Main,Old E-Soul,0,0,0,,Cherish...
+Dialogue: 0,0:18:57.51,0:18:59.90,Main,Old E-Soul,0,0,0,,that courage and justice in your hearts.
+Dialogue: 0,0:19:06.49,0:19:08.93,Flashback_Italics,Pomelo (flashback),0,0,0,,But I don't think you were\Ntrying to imitate before!
+Dialogue: 0,0:19:13.02,0:19:15.15,Main,Da Hu,0,0,0,,You... You're done for!
+Dialogue: 0,0:19:19.82,0:19:21.65,Main,Passerby,0,0,0,,Hello? Police?
+Dialogue: 0,0:19:23.36,0:19:25.07,Main,Er Hu,0,0,0,,Damn kid!
+Dialogue: 0,0:19:29.56,0:19:31.65,Main,Pomelo,0,0,0,,Get up, E-Soul!
+Dialogue: 0,0:19:50.02,0:19:51.51,Main,Old E-Soul,0,0,0,,A hero...
+Dialogue: 0,0:19:52.14,0:19:54.60,Main,Old E-Soul,0,0,0,,is the fireworks in the \Nhearts of the people.
+Dialogue: 0,0:19:55.27,0:19:57.27,Flashback,Yang Cheng (performance),0,0,0,,Stop right there!
+Dialogue: 0,0:19:57.27,0:19:59.31,Flashback,Yang Cheng (performance),0,0,0,,I will not let you proceed!
+Dialogue: 0,0:20:04.40,0:20:06.02,Main,Old E-Soul,0,0,0,,It matters not how tiny they may be.
+Dialogue: 0,0:20:41.84,0:20:45.67,Main,Pomelo,0,0,0,,This is the most amazing \Nperformance I've ever seen!
+Dialogue: 0,0:21:12.78,0:21:14.21,Main,Xia Qing,0,0,0,,Were you hurt anywhere?
+Dialogue: 0,0:21:14.21,0:21:16.26,Main,Pomelo,0,0,0,,I'm fine! E-Soul saved me!
+Dialogue: 0,0:21:17.06,0:21:19.93,Main,Xia Qing,0,0,0,,Are you okay? Do you need \Nto go to the hospital?
+Dialogue: 0,0:21:22.40,0:21:25.13,Main,Xia Qing,0,0,0,,Thank you! Thank goodness you were there!
+Dialogue: 0,0:21:25.13,0:21:26.44,Main,Xia Qing,0,0,0,,I—
+Dialogue: 0,0:21:26.44,0:21:28.52,Main,Xia Qing,0,0,0,,I still don't know what to call you.
+Dialogue: 0,0:21:37.73,0:21:38.81,Main,Yang Cheng,0,0,0,,Xia Qing...
+Dialogue: 0,0:21:38.81,0:21:39.85,Main,Shang Chao,0,0,0,,Xia Qing?
+Dialogue: 0,0:21:40.98,0:21:41.98,Main,Shang Chao,0,0,0,,Xia Qing!
+Dialogue: 0,0:21:44.38,0:21:45.88,Main,Xia Qing,0,0,0,,Shang Chao, what are you doing here?
+Dialogue: 0,0:21:45.88,0:21:48.69,Main,Shang Chao,0,0,0,,I didn't think I'd see you here. \NWhat a coincidence.
+Dialogue: 0,0:21:50.98,0:21:51.73,Main,Xia Qing,0,0,0,,E-Soul...
+Dialogue: 0,0:21:51.73,0:21:52.55,Main,Shang Chao,0,0,0,,Wait.
+Dialogue: 0,0:21:54.66,0:21:56.07,Main,Shang Chao,0,0,0,,I'm here for {\i1}you{\i0}...
+Dialogue: 0,0:21:57.50,0:21:58.31,Main,Shang Chao,0,0,0,,Yang Cheng.
+
+ 
